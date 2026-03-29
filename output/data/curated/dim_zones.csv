@@ -1,0 +1,1245 @@
+country,city,zone,zone_type,zone_prioritization,coverage_source,has_orders,has_metrics,has_zone_metadata,zone_key
+AR,Bahia Blanca,BAHIA_BLANCA_NORTE,Non Wealthy,Not Prioritized,both,True,True,True,AR | Bahia Blanca | BAHIA_BLANCA_NORTE
+AR,Bahia Blanca,BAHIA_BLANCA_SUR,Non Wealthy,Not Prioritized,both,True,True,True,AR | Bahia Blanca | BAHIA_BLANCA_SUR
+AR,Bariloche,BARILOCHE_CENTRO,Non Wealthy,Not Prioritized,both,True,True,True,AR | Bariloche | BARILOCHE_CENTRO
+AR,Buenos Aires,Avellaneda - Sarandi,Non Wealthy,High Priority,both,True,True,True,AR | Buenos Aires | Avellaneda - Sarandi
+AR,Buenos Aires,BERAZATEGUI,Non Wealthy,Prioritized,both,True,True,True,AR | Buenos Aires | BERAZATEGUI
+AR,Buenos Aires,Belgrano,Wealthy,Prioritized,both,True,True,True,AR | Buenos Aires | Belgrano
+AR,Buenos Aires,Boulogne,Non Wealthy,Prioritized,both,True,True,True,AR | Buenos Aires | Boulogne
+AR,Buenos Aires,Bs As Sur Adrogue,Wealthy,High Priority,both,True,True,True,AR | Buenos Aires | Bs As Sur Adrogue
+AR,Buenos Aires,Bs As Sur Barrio San Jose,Non Wealthy,Prioritized,both,True,True,True,AR | Buenos Aires | Bs As Sur Barrio San Jose
+AR,Buenos Aires,CABALLITO,Wealthy,Prioritized,both,True,True,True,AR | Buenos Aires | CABALLITO
+AR,Buenos Aires,Caseros - Bonich,Non Wealthy,Prioritized,both,True,True,True,AR | Buenos Aires | Caseros - Bonich
+AR,Buenos Aires,Castelar - Ituzaingo,Non Wealthy,High Priority,both,True,True,True,AR | Buenos Aires | Castelar - Ituzaingo
+AR,Buenos Aires,Chacabuco - La Boca,Non Wealthy,Prioritized,both,True,True,True,AR | Buenos Aires | Chacabuco - La Boca
+AR,Buenos Aires,Claypole,Non Wealthy,Prioritized,both,True,True,True,AR | Buenos Aires | Claypole
+AR,Buenos Aires,DEL_VISO,Non Wealthy,Prioritized,both,True,True,True,AR | Buenos Aires | DEL_VISO
+AR,Buenos Aires,DEVOTO,Wealthy,Prioritized,both,True,True,True,AR | Buenos Aires | DEVOTO
+AR,Buenos Aires,ESCOBAR,Non Wealthy,Prioritized,both,True,True,True,AR | Buenos Aires | ESCOBAR
+AR,Buenos Aires,EZEIZA,Non Wealthy,Prioritized,both,True,True,True,AR | Buenos Aires | EZEIZA
+AR,Buenos Aires,Flores,Wealthy,Prioritized,both,True,True,True,AR | Buenos Aires | Flores
+AR,Buenos Aires,Hurlingham,Non Wealthy,Prioritized,both,True,True,True,AR | Buenos Aires | Hurlingham
+AR,Buenos Aires,Lanus,Non Wealthy,High Priority,both,True,True,True,AR | Buenos Aires | Lanus
+AR,Buenos Aires,Liniers - Lugano,Non Wealthy,High Priority,both,True,True,True,AR | Buenos Aires | Liniers - Lugano
+AR,Buenos Aires,Lomas de Zamora - Banfield,Wealthy,High Priority,both,True,True,True,AR | Buenos Aires | Lomas de Zamora - Banfield
+AR,Buenos Aires,MASCHWITZ,Non Wealthy,Prioritized,both,True,True,True,AR | Buenos Aires | MASCHWITZ
+AR,Buenos Aires,Merlo Moreno,Non Wealthy,Prioritized,both,True,True,True,AR | Buenos Aires | Merlo Moreno
+AR,Buenos Aires,Microcentro,Wealthy,Prioritized,both,True,True,True,AR | Buenos Aires | Microcentro
+AR,Buenos Aires,Monte Grande,Non Wealthy,Prioritized,both,True,True,True,AR | Buenos Aires | Monte Grande
+AR,Buenos Aires,Moron - El Palomar,Non Wealthy,High Priority,both,True,True,True,AR | Buenos Aires | Moron - El Palomar
+AR,Buenos Aires,Munro,Non Wealthy,High Priority,both,True,True,True,AR | Buenos Aires | Munro
+AR,Buenos Aires,Nordelta,Wealthy,Prioritized,both,True,True,True,AR | Buenos Aires | Nordelta
+AR,Buenos Aires,PACHECO,Non Wealthy,Prioritized,both,True,True,True,AR | Buenos Aires | PACHECO
+AR,Buenos Aires,PILAR,Non Wealthy,Prioritized,both,True,True,True,AR | Buenos Aires | PILAR
+AR,Buenos Aires,Palermo,Wealthy,Prioritized,both,True,True,True,AR | Buenos Aires | Palermo
+AR,Buenos Aires,Quilmes,Non Wealthy,Prioritized,both,True,True,True,AR | Buenos Aires | Quilmes
+AR,Buenos Aires,Ramos,Non Wealthy,High Priority,both,True,True,True,AR | Buenos Aires | Ramos
+AR,Buenos Aires,San Fernando - Tigre,Wealthy,Prioritized,both,True,True,True,AR | Buenos Aires | San Fernando - Tigre
+AR,Buenos Aires,San Isidro - Victoria,Wealthy,Prioritized,both,True,True,True,AR | Buenos Aires | San Isidro - Victoria
+AR,Buenos Aires,San Justo - Villa Madero,Non Wealthy,Prioritized,both,True,True,True,AR | Buenos Aires | San Justo - Villa Madero
+AR,Buenos Aires,San Miguel,Non Wealthy,Prioritized,both,True,True,True,AR | Buenos Aires | San Miguel
+AR,Buenos Aires,Urquiza - Saavedra,Wealthy,Prioritized,both,True,True,True,AR | Buenos Aires | Urquiza - Saavedra
+AR,Buenos Aires,Vicente Lopez - Olivos,Wealthy,Prioritized,both,True,True,True,AR | Buenos Aires | Vicente Lopez - Olivos
+AR,Buenos Aires,Villa Ballester,Non Wealthy,High Priority,both,True,True,True,AR | Buenos Aires | Villa Ballester
+AR,Cordoba,CORDOBA_CERRO_ROSAS,Wealthy,Prioritized,both,True,True,True,AR | Cordoba | CORDOBA_CERRO_ROSAS
+AR,Cordoba,CORDOBA_COLON,Non Wealthy,Prioritized,both,True,True,True,AR | Cordoba | CORDOBA_COLON
+AR,Cordoba,Cordoba Centro,Non Wealthy,Prioritized,both,True,True,True,AR | Cordoba | Cordoba Centro
+AR,Cordoba,Cordoba Cofico,Non Wealthy,Prioritized,both,True,True,True,AR | Cordoba | Cordoba Cofico
+AR,Cordoba,Cordoba Zona Norte,Wealthy,Prioritized,both,True,True,True,AR | Cordoba | Cordoba Zona Norte
+AR,Cordoba,Cordoba Zona Sur,Non Wealthy,Prioritized,both,True,True,True,AR | Cordoba | Cordoba Zona Sur
+AR,Cordoba,General Paz,Non Wealthy,Prioritized,both,True,True,True,AR | Cordoba | General Paz
+AR,Cordoba,Nueva Cordoba,Non Wealthy,Prioritized,both,True,True,True,AR | Cordoba | Nueva Cordoba
+AR,Cordoba,Racing Club,Non Wealthy,Prioritized,both,True,True,True,AR | Cordoba | Racing Club
+AR,Cordoba,Sabattini Altamira,Non Wealthy,Prioritized,both,True,True,True,AR | Cordoba | Sabattini Altamira
+AR,Cordoba,VILLA_ALLENDE,Wealthy,Not Prioritized,both,True,True,True,AR | Cordoba | VILLA_ALLENDE
+AR,Cordoba,Valle Escondido,Wealthy,Prioritized,both,True,True,True,AR | Cordoba | Valle Escondido
+AR,Cordoba,Villa Adela,Wealthy,Prioritized,both,True,True,True,AR | Cordoba | Villa Adela
+AR,Corrientes,Corrientes,Non Wealthy,Not Prioritized,both,True,True,True,AR | Corrientes | Corrientes
+AR,La Plata,City Bell,Non Wealthy,Prioritized,both,True,True,True,AR | La Plata | City Bell
+AR,La Plata,Gonnet,Non Wealthy,Prioritized,both,True,True,True,AR | La Plata | Gonnet
+AR,La Plata,Malvinas los hornos,Non Wealthy,Prioritized,both,True,True,True,AR | La Plata | Malvinas los hornos
+AR,La Plata,Plaza italia,Non Wealthy,Prioritized,both,True,True,True,AR | La Plata | Plaza italia
+AR,La Rioja,LA_RIOJA,Non Wealthy,Not Prioritized,both,True,True,True,AR | La Rioja | LA_RIOJA
+AR,Lujan,LUJAN,Non Wealthy,Not Prioritized,both,True,True,True,AR | Lujan | LUJAN
+AR,Mar Del Plata,MAR_DEL_PLATA_CENTRO,Non Wealthy,Prioritized,both,True,True,True,AR | Mar Del Plata | MAR_DEL_PLATA_CENTRO
+AR,Mar Del Plata,MAR_DEL_PLATA_NORTE,Non Wealthy,Prioritized,both,True,True,True,AR | Mar Del Plata | MAR_DEL_PLATA_NORTE
+AR,Mar Del Plata,MAR_DEL_PLATA_SUR,Non Wealthy,Prioritized,both,True,True,True,AR | Mar Del Plata | MAR_DEL_PLATA_SUR
+AR,Mendoza,GRAN_MENDOZA_GODOY,Non Wealthy,Not Prioritized,both,True,True,True,AR | Mendoza | GRAN_MENDOZA_GODOY
+AR,Mendoza,GRAN_MENDOZA_MAIPU,Non Wealthy,Not Prioritized,both,True,True,True,AR | Mendoza | GRAN_MENDOZA_MAIPU
+AR,Mendoza,GRAN_MENDOZA_NORTE,Non Wealthy,Not Prioritized,both,True,True,True,AR | Mendoza | GRAN_MENDOZA_NORTE
+AR,Mendoza,GRAN_MENDOZA_SUR,Non Wealthy,Not Prioritized,both,True,True,True,AR | Mendoza | GRAN_MENDOZA_SUR
+AR,Neuquen,Neuquen Centro,Non Wealthy,Not Prioritized,both,True,True,True,AR | Neuquen | Neuquen Centro
+AR,Neuquen,Other,,,left_only,True,False,False,AR | Neuquen | Other
+AR,Other,Other,,,left_only,True,False,False,AR | Other | Other
+AR,Parana,Parana,Non Wealthy,Not Prioritized,both,True,True,True,AR | Parana | Parana
+AR,Posadas,Posadas,Non Wealthy,Not Prioritized,both,True,True,True,AR | Posadas | Posadas
+AR,Resistencia,RESISTENCIA,Non Wealthy,Not Prioritized,both,True,True,True,AR | Resistencia | RESISTENCIA
+AR,Rio Cuarto,RIO_CUARTO,Non Wealthy,Not Prioritized,both,True,True,True,AR | Rio Cuarto | RIO_CUARTO
+AR,Rosario,Belgrano,Non Wealthy,Prioritized,both,True,True,True,AR | Rosario | Belgrano
+AR,Rosario,Rosario (Centro),Non Wealthy,Prioritized,both,True,True,True,AR | Rosario | Rosario (Centro)
+AR,Rosario,Rosario Norte,Non Wealthy,Prioritized,both,True,True,True,AR | Rosario | Rosario Norte
+AR,Rosario,Rosario Shopping,Non Wealthy,Prioritized,both,True,True,True,AR | Rosario | Rosario Shopping
+AR,Rosario,Rosario Sur,Non Wealthy,Prioritized,both,True,True,True,AR | Rosario | Rosario Sur
+AR,Salta,ALVARADO_PULLAY,Non Wealthy,Not Prioritized,both,True,True,True,AR | Salta | ALVARADO_PULLAY
+AR,Salta,Salta_Centro,Non Wealthy,Not Prioritized,both,True,True,True,AR | Salta | Salta_Centro
+AR,Salta,Salta_Tres_Cerritos,Non Wealthy,Not Prioritized,both,True,True,True,AR | Salta | Salta_Tres_Cerritos
+AR,San Fernando,Catamarca,Non Wealthy,Not Prioritized,both,True,True,True,AR | San Fernando | Catamarca
+AR,San Juan,SAN_JUAN_NORTE,Non Wealthy,Not Prioritized,both,True,True,True,AR | San Juan | SAN_JUAN_NORTE
+AR,San Juan,SAN_JUAN_OESTE,Non Wealthy,Not Prioritized,both,True,True,True,AR | San Juan | SAN_JUAN_OESTE
+AR,San Juan,SAN_JUAN_SUR,Non Wealthy,Not Prioritized,both,True,True,True,AR | San Juan | SAN_JUAN_SUR
+AR,San Luis,SAN_LUIS,Non Wealthy,Not Prioritized,both,True,True,True,AR | San Luis | SAN_LUIS
+AR,San Miguel De Tucuman,Tucuman,Non Wealthy,Not Prioritized,both,True,True,True,AR | San Miguel De Tucuman | Tucuman
+AR,San Miguel De Tucuman,Yerba Buena,Non Wealthy,Not Prioritized,both,True,True,True,AR | San Miguel De Tucuman | Yerba Buena
+AR,San Rafael,SAN_RAFAEL,Non Wealthy,Not Prioritized,both,True,True,True,AR | San Rafael | SAN_RAFAEL
+AR,San Salvador De Jujuy,JUJUY,Non Wealthy,Not Prioritized,both,True,True,True,AR | San Salvador De Jujuy | JUJUY
+AR,Santafe,SANTA_FE_UNIVERSIDAD,Non Wealthy,Not Prioritized,both,True,True,True,AR | Santafe | SANTA_FE_UNIVERSIDAD
+AR,Santafe,Santa Fe,Non Wealthy,Not Prioritized,both,True,True,True,AR | Santafe | Santa Fe
+AR,Santiago Del Estero,SANTIAGO_DEL_ESTERO,Non Wealthy,Not Prioritized,both,True,True,True,AR | Santiago Del Estero | SANTIAGO_DEL_ESTERO
+AR,Tandil,TANDIL,Non Wealthy,Not Prioritized,both,True,True,True,AR | Tandil | TANDIL
+AR,Villa Carlos Paz,Carlos Paz,Non Wealthy,Not Prioritized,both,True,True,True,AR | Villa Carlos Paz | Carlos Paz
+BR,Americana,DOM JARDIM GIRASSOL AME,Non Wealthy,Not Prioritized,both,True,True,True,BR | Americana | DOM JARDIM GIRASSOL AME
+BR,Americana,DOM JARDIM MOLLON STA,,,left_only,True,False,False,BR | Americana | DOM JARDIM MOLLON STA
+BR,Amparo,Amparo,,,left_only,True,False,False,BR | Amparo | Amparo
+BR,Anapolis,MP Jardim Bela Vista/Vila Góis APS,,,left_only,True,False,False,BR | Anapolis | MP Jardim Bela Vista/Vila Góis APS
+BR,Anapolis,MP Vila Brasil/Vila Santa Maria APS,,,left_only,True,False,False,BR | Anapolis | MP Vila Brasil/Vila Santa Maria APS
+BR,Anapolis,MP Vila Goiás/Vila Industrial APS,,,left_only,True,False,False,BR | Anapolis | MP Vila Goiás/Vila Industrial APS
+BR,Anapolis,MP Vila Santa Maria de Nazareth APS,,,left_only,True,False,False,BR | Anapolis | MP Vila Santa Maria de Nazareth APS
+BR,Aracaju,Barra dos Coqueiros,,,left_only,True,False,False,BR | Aracaju | Barra dos Coqueiros
+BR,Aracaju,Eduardo Gomes,,,left_only,True,False,False,BR | Aracaju | Eduardo Gomes
+BR,Aracaju,Japãozinho,Non Wealthy,Not Prioritized,both,True,True,True,BR | Aracaju | Japãozinho
+BR,Aracaju,Marcelo Deda,Non Wealthy,Not Prioritized,both,True,True,True,BR | Aracaju | Marcelo Deda
+BR,Aracaju,Other,,,left_only,True,False,False,BR | Aracaju | Other
+BR,Aracaju,SE - AJU - Aracaju,Non Wealthy,Not Prioritized,both,True,True,True,BR | Aracaju | SE - AJU - Aracaju
+BR,Aracaju,Soledade,,,left_only,True,False,False,BR | Aracaju | Soledade
+BR,Araraquara,SP -  ARA - Vila de Aracoara,,,left_only,True,False,False,BR | Araraquara | SP -  ARA - Vila de Aracoara
+BR,Araraquara,SP - ARA - Jardim Tangara,,,left_only,True,False,False,BR | Araraquara | SP - ARA - Jardim Tangara
+BR,Araraquara,SP - ARA - Jardim universal,,,left_only,True,False,False,BR | Araraquara | SP - ARA - Jardim universal
+BR,Araçatuba,BRZ Araçatuba ATU,,,left_only,True,False,False,BR | Araçatuba | BRZ Araçatuba ATU
+BR,Atibaia,DOM VILA JUNQUEIRA ATI,,,left_only,True,False,False,BR | Atibaia | DOM VILA JUNQUEIRA ATI
+BR,Balneario Camboriu,SC - BAL - Balneário,Non Wealthy,Not Prioritized,both,True,True,True,BR | Balneario Camboriu | SC - BAL - Balneário
+BR,Barreiras,DOM SANDRA REGINA BAE,,,left_only,True,False,False,BR | Barreiras | DOM SANDRA REGINA BAE
+BR,Bauru,FS Jardim Estoril/Centro - BAU,,,left_only,True,False,False,BR | Bauru | FS Jardim Estoril/Centro - BAU
+BR,Bauru,FS Parque Jardim Europa/Vila Riachuelo - BAU,Non Wealthy,Not Prioritized,both,True,True,True,BR | Bauru | FS Parque Jardim Europa/Vila Riachuelo - BAU
+BR,Bauru,FS Vila Bonfim/Vila Universitária/Higienópolis - BAU,Non Wealthy,Not Prioritized,both,True,True,True,BR | Bauru | FS Vila Bonfim/Vila Universitária/Higienópolis - BAU
+BR,Bauru,FS Vila Regina - BAU,,,left_only,True,False,False,BR | Bauru | FS Vila Regina - BAU
+BR,Bauru,MP Jardim Marambá/Vila Monlevade - BAU,,,left_only,True,False,False,BR | Bauru | MP Jardim Marambá/Vila Monlevade - BAU
+BR,Bauru,MP Jardim Niceia/Jardim Colonial/Jardim Sambura - BAU,,,left_only,True,False,False,BR | Bauru | MP Jardim Niceia/Jardim Colonial/Jardim Sambura - BAU
+BR,Belem,PA - BEL - Belém,Non Wealthy,Not Prioritized,both,True,True,True,BR | Belem | PA - BEL - Belém
+BR,Belo Horizonte,Gloria/Chacaras_Pampulha,Non Wealthy,Not Prioritized,both,True,True,True,BR | Belo Horizonte | Gloria/Chacaras_Pampulha
+BR,Belo Horizonte,MG - BH - Buritis e Belvedere,Wealthy,Prioritized,both,True,True,True,BR | Belo Horizonte | MG - BH - Buritis e Belvedere
+BR,Belo Horizonte,MG - BH - Caiçara/Padre Eustáquio/Gameleira,Non Wealthy,Not Prioritized,both,True,True,True,BR | Belo Horizonte | MG - BH - Caiçara/Padre Eustáquio/Gameleira
+BR,Belo Horizonte,MG - BH - Contagem,Non Wealthy,Not Prioritized,both,True,True,True,BR | Belo Horizonte | MG - BH - Contagem
+BR,Belo Horizonte,MG - BH -Centro Sul,Non Wealthy,High Priority,both,True,True,True,BR | Belo Horizonte | MG - BH -Centro Sul
+BR,Belo Horizonte,MG - BHZ - Barreiro,Non Wealthy,Not Prioritized,both,True,True,True,BR | Belo Horizonte | MG - BHZ - Barreiro
+BR,Belo Horizonte,MG - BHZ - Cachoeirinha,Non Wealthy,High Priority,both,True,True,True,BR | Belo Horizonte | MG - BHZ - Cachoeirinha
+BR,Belo Horizonte,MG - BHZ - Condominios Nova Lima,Non Wealthy,Not Prioritized,both,True,True,True,BR | Belo Horizonte | MG - BHZ - Condominios Nova Lima
+BR,Belo Horizonte,MG - BHZ - Extremo Leste,Non Wealthy,Prioritized,both,True,True,True,BR | Belo Horizonte | MG - BHZ - Extremo Leste
+BR,Belo Horizonte,MG - BHZ - Sul,Non Wealthy,Not Prioritized,both,True,True,True,BR | Belo Horizonte | MG - BHZ - Sul
+BR,Belo Horizonte,MG - CON - Industrial,Non Wealthy,Not Prioritized,both,True,True,True,BR | Belo Horizonte | MG - CON - Industrial
+BR,Belo Horizonte,Ouro_preto/Dona_clara,Non Wealthy,Prioritized,both,True,True,True,BR | Belo Horizonte | Ouro_preto/Dona_clara
+BR,Belo Horizonte,Santa_amalia/Venda_Nova,Non Wealthy,Not Prioritized,both,True,True,True,BR | Belo Horizonte | Santa_amalia/Venda_Nova
+BR,Bertioga,Bertioga MP,,,left_only,True,False,False,BR | Bertioga | Bertioga MP
+BR,Betim,Betim MP,,,left_only,True,False,False,BR | Betim | Betim MP
+BR,Blumenau,FS Petrópolis/Centro/Jardim Blumenau BNU,Non Wealthy,Not Prioritized,both,True,True,True,BR | Blumenau | FS Petrópolis/Centro/Jardim Blumenau BNU
+BR,Blumenau,FS Vila Nova/Boa Vista/VIctor Konder BNU,,,left_only,True,False,False,BR | Blumenau | FS Vila Nova/Boa Vista/VIctor Konder BNU
+BR,Blumenau,MP Escola Agrícola/Itoupava Seca/Salto Norte BNU,,,left_only,True,False,False,BR | Blumenau | MP Escola Agrícola/Itoupava Seca/Salto Norte BNU
+BR,Blumenau,MP Velha/Asilo BNU,,,left_only,True,False,False,BR | Blumenau | MP Velha/Asilo BNU
+BR,Brasilia,DF - BSB - Asa Sul/Asa Norte,Wealthy,Not Prioritized,both,True,True,True,BR | Brasilia | DF - BSB - Asa Sul/Asa Norte
+BR,Brasilia,DF - BSB - Guará,Wealthy,Not Prioritized,both,True,True,True,BR | Brasilia | DF - BSB - Guará
+BR,Brasilia,DF - BSB - Lago Norte,Non Wealthy,Not Prioritized,both,True,True,True,BR | Brasilia | DF - BSB - Lago Norte
+BR,Brasilia,DF - BSB - Lago Sul,Non Wealthy,Not Prioritized,both,True,True,True,BR | Brasilia | DF - BSB - Lago Sul
+BR,Brasilia,DF - BSB - Sobradinho,,,left_only,True,False,False,BR | Brasilia | DF - BSB - Sobradinho
+BR,Brasilia,DF - BSB - Águas Claras,Non Wealthy,Not Prioritized,both,True,True,True,BR | Brasilia | DF - BSB - Águas Claras
+BR,Cabo Frio,DOM PARQUE CENTRAL CAF,,,left_only,True,False,False,BR | Cabo Frio | DOM PARQUE CENTRAL CAF
+BR,Campina Grande,Campina Grande FS,,,left_only,True,False,False,BR | Campina Grande | Campina Grande FS
+BR,Campina Grande,Campina Grande MP,Non Wealthy,Not Prioritized,both,True,True,True,BR | Campina Grande | Campina Grande MP
+BR,Campinas,Cidade Satélite,Non Wealthy,Not Prioritized,both,True,True,True,BR | Campinas | Cidade Satélite
+BR,Campinas,Jardim Nova America,,,left_only,True,False,False,BR | Campinas | Jardim Nova America
+BR,Campinas,Jardim Ouro Verde,Non Wealthy,Not Prioritized,both,True,True,True,BR | Campinas | Jardim Ouro Verde
+BR,Campinas,SP - CPS - Cambuí/Centro,Wealthy,Prioritized,both,True,True,True,BR | Campinas | SP - CPS - Cambuí/Centro
+BR,Campinas,SP - CPS - Extremo Sul Divisa,Non Wealthy,Not Prioritized,both,True,True,True,BR | Campinas | SP - CPS - Extremo Sul Divisa
+BR,Campinas,SP - CPS - Gramado,Wealthy,Not Prioritized,both,True,True,True,BR | Campinas | SP - CPS - Gramado
+BR,Campinas,SP - CPS - JD Novo Campos Eliseos/Pauliceia,Non Wealthy,Not Prioritized,both,True,True,True,BR | Campinas | SP - CPS - JD Novo Campos Eliseos/Pauliceia
+BR,Campinas,SP - CPS - Jardim Trevo,Non Wealthy,Not Prioritized,both,True,True,True,BR | Campinas | SP - CPS - Jardim Trevo
+BR,Campinas,SP - CPS - Mansões,Non Wealthy,Prioritized,both,True,True,True,BR | Campinas | SP - CPS - Mansões
+BR,Campinas,SP - CPS - Sousas,Non Wealthy,Not Prioritized,both,True,True,True,BR | Campinas | SP - CPS - Sousas
+BR,Campinas,SP - CPS - Swiss Park,Non Wealthy,Not Prioritized,both,True,True,True,BR | Campinas | SP - CPS - Swiss Park
+BR,Campinas,SP - CPS - Taquaral,Non Wealthy,Prioritized,both,True,True,True,BR | Campinas | SP - CPS - Taquaral
+BR,Campinas,SP - CPS - Vila Boa Vista,Non Wealthy,Not Prioritized,both,True,True,True,BR | Campinas | SP - CPS - Vila Boa Vista
+BR,Campinas,SP - VCP - Barão Geraldo/Alphaville,Non Wealthy,Prioritized,both,True,True,True,BR | Campinas | SP - VCP - Barão Geraldo/Alphaville
+BR,Campinas,SP - VCP - Jardim Itatinga,Non Wealthy,Not Prioritized,both,True,True,True,BR | Campinas | SP - VCP - Jardim Itatinga
+BR,Campinas,SP - VCP - Jardim Santa Cruz,Non Wealthy,Not Prioritized,both,True,True,True,BR | Campinas | SP - VCP - Jardim Santa Cruz
+BR,Campinas,SP - VCP - Jardim Santa Lúcia,Non Wealthy,Not Prioritized,both,True,True,True,BR | Campinas | SP - VCP - Jardim Santa Lúcia
+BR,Campo Grande,Campo Grande Expansión,Non Wealthy,Not Prioritized,both,True,True,True,BR | Campo Grande | Campo Grande Expansión
+BR,Campos Dos Goytacazes,MP Jardim Carioca GOY,,,left_only,True,False,False,BR | Campos Dos Goytacazes | MP Jardim Carioca GOY
+BR,Campos Dos Goytacazes,MP Parque João Seixas GOY,,,left_only,True,False,False,BR | Campos Dos Goytacazes | MP Parque João Seixas GOY
+BR,Campos Dos Goytacazes,MP Parque São Lino GOY,,,left_only,True,False,False,BR | Campos Dos Goytacazes | MP Parque São Lino GOY
+BR,Campos Dos Goytacazes,MP Vila da Rainha GOY,,,left_only,True,False,False,BR | Campos Dos Goytacazes | MP Vila da Rainha GOY
+BR,Campos Dos Goytacazes,RJ -  CDG - Parque Lulio Negrão,,,left_only,True,False,False,BR | Campos Dos Goytacazes | RJ -  CDG - Parque Lulio Negrão
+BR,Caruaru,FS Universitario - CAU,,,left_only,True,False,False,BR | Caruaru | FS Universitario - CAU
+BR,Caruaru,MP Kennedy/Caiuca/Maria Auxiliadora - CAU,,,left_only,True,False,False,BR | Caruaru | MP Kennedy/Caiuca/Maria Auxiliadora - CAU
+BR,Cascavel,PH Cascavel CAC,Non Wealthy,Not Prioritized,both,True,True,True,BR | Cascavel | PH Cascavel CAC
+BR,Caxias Do Sul,FS Cristo Redentor/Nossa sra. de lourdes/Centro CXJ,,,left_only,True,False,False,BR | Caxias Do Sul | FS Cristo Redentor/Nossa sra. de lourdes/Centro CXJ
+BR,Caxias Do Sul,FS Rio Branco/São Leopoldo/Floresta/Medianeira/São Pelegrino CXJ,Non Wealthy,Not Prioritized,both,True,True,True,BR | Caxias Do Sul | FS Rio Branco/São Leopoldo/Floresta/Medianeira/São Pelegrino CXJ
+BR,Caxias Do Sul,MP Mal. Floriano CXJ,,,left_only,True,False,False,BR | Caxias Do Sul | MP Mal. Floriano CXJ
+BR,Chapeco,Chapeco,,,left_only,True,False,False,BR | Chapeco | Chapeco
+BR,Cuiaba,Cristo Rei,,,left_only,True,False,False,BR | Cuiaba | Cristo Rei
+BR,Cuiaba,FS Lixeira/Baú/Jardim Leblon/Bosque da Saúde/Canjica/Terra nova/Dom bosco/Campo Verde - CGB,,,left_only,True,False,False,BR | Cuiaba | FS Lixeira/Baú/Jardim Leblon/Bosque da Saúde/Canjica/Terra nova/Dom bosco/Campo Verde - CGB
+BR,Cuiaba,FS Santa Helena/Araes/Duque de Caxias/Centro Norte/Morada do Sol/Quilombo/Santa Maria - CGB,,,left_only,True,False,False,BR | Cuiaba | FS Santa Helena/Araes/Duque de Caxias/Centro Norte/Morada do Sol/Quilombo/Santa Maria - CGB
+BR,Cuiaba,Jardim Imperial,,,left_only,True,False,False,BR | Cuiaba | Jardim Imperial
+BR,Cuiaba,MP Grande Terceiro/Barbado/Jardim California/Jardim Petrópolis/Boa esperança - CGB,,,left_only,True,False,False,BR | Cuiaba | MP Grande Terceiro/Barbado/Jardim California/Jardim Petrópolis/Boa esperança - CGB
+BR,Cuiaba,MP Jardim Cuiabá/Goiabeira/Santa Rosa - CGB,,,left_only,True,False,False,BR | Cuiaba | MP Jardim Cuiabá/Goiabeira/Santa Rosa - CGB
+BR,Cuiaba,MP Poção/Areão/Jardim Guanabara - CGB,,,left_only,True,False,False,BR | Cuiaba | MP Poção/Areão/Jardim Guanabara - CGB
+BR,Cuiaba,MP UFMT/Jardim das Américas/Jardim Leblon/Pedregal/Jardim Renascer/Jardim Itália - CGB,,,left_only,True,False,False,BR | Cuiaba | MP UFMT/Jardim das Américas/Jardim Leblon/Pedregal/Jardim Renascer/Jardim Itália - CGB
+BR,Cuiaba,Morro da Serra,,,left_only,True,False,False,BR | Cuiaba | Morro da Serra
+BR,Cuiaba,Passagem da Conceição,Non Wealthy,Not Prioritized,both,True,True,True,BR | Cuiaba | Passagem da Conceição
+BR,Cuiaba,Petrópolis,,,left_only,True,False,False,BR | Cuiaba | Petrópolis
+BR,Cuiaba,Várzea Grande,,,left_only,True,False,False,BR | Cuiaba | Várzea Grande
+BR,Curitiba,PR - CWB - Bacacheri/Santa Candida,Non Wealthy,Prioritized,both,True,True,True,BR | Curitiba | PR - CWB - Bacacheri/Santa Candida
+BR,Curitiba,PR - CWB - Batel/Centro,Wealthy,Prioritized,both,True,True,True,BR | Curitiba | PR - CWB - Batel/Centro
+BR,Curitiba,PR - CWB - Bigorrilho,Wealthy,Prioritized,both,True,True,True,BR | Curitiba | PR - CWB - Bigorrilho
+BR,Curitiba,PR - CWB - Boqueirão/Cajuru,Non Wealthy,Not Prioritized,both,True,True,True,BR | Curitiba | PR - CWB - Boqueirão/Cajuru
+BR,Curitiba,PR - CWB - CIC,Non Wealthy,Not Prioritized,both,True,True,True,BR | Curitiba | PR - CWB - CIC
+BR,Curitiba,PR - CWB - Centro Civico/Merces,Non Wealthy,Prioritized,both,True,True,True,BR | Curitiba | PR - CWB - Centro Civico/Merces
+BR,Curitiba,PR - CWB - Cristo Rei/Juveve,Wealthy,Prioritized,both,True,True,True,BR | Curitiba | PR - CWB - Cristo Rei/Juveve
+BR,Curitiba,PR - CWB - Novo Mundo,Non Wealthy,Prioritized,both,True,True,True,BR | Curitiba | PR - CWB - Novo Mundo
+BR,Curitiba,PR - CWB - Pinheirinho/Sítio Cercado,Non Wealthy,Not Prioritized,both,True,True,True,BR | Curitiba | PR - CWB - Pinheirinho/Sítio Cercado
+BR,Curitiba,PR - CWB - Santa Felicidade,Wealthy,Not Prioritized,both,True,True,True,BR | Curitiba | PR - CWB - Santa Felicidade
+BR,Curitiba,PR - SJP - São José dos Pinhais,Non Wealthy,Not Prioritized,both,True,True,True,BR | Curitiba | PR - SJP - São José dos Pinhais
+BR,Florianopolis,SC - FLN - Centro,Wealthy,Not Prioritized,both,True,True,True,BR | Florianopolis | SC - FLN - Centro
+BR,Florianopolis,SC - FLN - Continente,Non Wealthy,Not Prioritized,both,True,True,True,BR | Florianopolis | SC - FLN - Continente
+BR,Florianopolis,SC - FLN - Coqueiros,Non Wealthy,Not Prioritized,both,True,True,True,BR | Florianopolis | SC - FLN - Coqueiros
+BR,Florianopolis,SC - FLN - Ilha Norte,Non Wealthy,Not Prioritized,both,True,True,True,BR | Florianopolis | SC - FLN - Ilha Norte
+BR,Florianopolis,SC - FLN - Ilha Sul,Non Wealthy,Not Prioritized,both,True,True,True,BR | Florianopolis | SC - FLN - Ilha Sul
+BR,Florianopolis,SC - FLN - Santo Antonio de Lisboa,Non Wealthy,Not Prioritized,both,True,True,True,BR | Florianopolis | SC - FLN - Santo Antonio de Lisboa
+BR,Florianopolis,SC - FLN - São José,Non Wealthy,Not Prioritized,both,True,True,True,BR | Florianopolis | SC - FLN - São José
+BR,Florianopolis,SC - FLN - Trindade,Non Wealthy,Not Prioritized,both,True,True,True,BR | Florianopolis | SC - FLN - Trindade
+BR,Fortaleza,ce_for_aldeota/coco,Wealthy,Prioritized,both,True,True,True,BR | Fortaleza | ce_for_aldeota/coco
+BR,Fortaleza,ce_for_centro/fatima/parquelandia,Non Wealthy,Not Prioritized,both,True,True,True,BR | Fortaleza | ce_for_centro/fatima/parquelandia
+BR,Fortaleza,ce_for_dunas/mdb/p_do_futuro/porto,Wealthy,Not Prioritized,both,True,True,True,BR | Fortaleza | ce_for_dunas/mdb/p_do_futuro/porto
+BR,Fortaleza,ce_for_e_queiroz/cambeba/cid_dos_fun,Wealthy,Not Prioritized,both,True,True,True,BR | Fortaleza | ce_for_e_queiroz/cambeba/cid_dos_fun
+BR,Fortaleza,ce_for_l_redonda/sabiaguaba,Non Wealthy,Not Prioritized,both,True,True,True,BR | Fortaleza | ce_for_l_redonda/sabiaguaba
+BR,Fortaleza,ce_for_messejana/jangurussu,Non Wealthy,Not Prioritized,both,True,True,True,BR | Fortaleza | ce_for_messejana/jangurussu
+BR,Fortaleza,ce_for_montese/aero/castelao,Non Wealthy,Not Prioritized,both,True,True,True,BR | Fortaleza | ce_for_montese/aero/castelao
+BR,Fortaleza,ce_for_p_kennedy/a_bezerra/v_velha,Non Wealthy,Not Prioritized,both,True,True,True,BR | Fortaleza | ce_for_p_kennedy/a_bezerra/v_velha
+BR,Fortaleza,ce_for_passare/modubim,Non Wealthy,Not Prioritized,both,True,True,True,BR | Fortaleza | ce_for_passare/modubim
+BR,Fortaleza,ce_for_pici/joquei_c/parangaba,Non Wealthy,Not Prioritized,both,True,True,True,BR | Fortaleza | ce_for_pici/joquei_c/parangaba
+BR,Foz Do Iguaçu,PR - FOZ - Bairro Morumbi,,,left_only,True,False,False,BR | Foz Do Iguaçu | PR - FOZ - Bairro Morumbi
+BR,Foz Do Iguaçu,PR - FOZ - Bairro Portal,,,left_only,True,False,False,BR | Foz Do Iguaçu | PR - FOZ - Bairro Portal
+BR,Foz Do Iguaçu,PR - FOZ - Centro,,,left_only,True,False,False,BR | Foz Do Iguaçu | PR - FOZ - Centro
+BR,Foz Do Iguaçu,PR - FOZ - Jardim Itamarati,,,left_only,True,False,False,BR | Foz Do Iguaçu | PR - FOZ - Jardim Itamarati
+BR,Foz Do Iguaçu,PR - FOZ - Jardim Jupira,,,left_only,True,False,False,BR | Foz Do Iguaçu | PR - FOZ - Jardim Jupira
+BR,Foz Do Iguaçu,PR - FOZ - Jardim Niteroi,,,left_only,True,False,False,BR | Foz Do Iguaçu | PR - FOZ - Jardim Niteroi
+BR,Foz Do Iguaçu,PR - FOZ - Vila Militar,,,left_only,True,False,False,BR | Foz Do Iguaçu | PR - FOZ - Vila Militar
+BR,Foz Do Iguaçu,PR - Foz - Bairro Três Fonteiras,,,left_only,True,False,False,BR | Foz Do Iguaçu | PR - Foz - Bairro Três Fonteiras
+BR,Foz Do Iguaçu,PR - Foz - Jardim do Horto,,,left_only,True,False,False,BR | Foz Do Iguaçu | PR - Foz - Jardim do Horto
+BR,Foz Do Iguaçu,PR-  FOZ - Jardim Eldorado,,,left_only,True,False,False,BR | Foz Do Iguaçu | PR-  FOZ - Jardim Eldorado
+BR,Foz Do Iguaçu,PR- FOZ - Vila A,,,left_only,True,False,False,BR | Foz Do Iguaçu | PR- FOZ - Vila A
+BR,Franca,FS Vila Aparecida FRC,,,left_only,True,False,False,BR | Franca | FS Vila Aparecida FRC
+BR,Franca,FS Vila FLores FRC,,,left_only,True,False,False,BR | Franca | FS Vila FLores FRC
+BR,Franca,MP Parque Vicente Leporace 1 FRC,,,left_only,True,False,False,BR | Franca | MP Parque Vicente Leporace 1 FRC
+BR,Franca,MP Vila Imperador FRC,,,left_only,True,False,False,BR | Franca | MP Vila Imperador FRC
+BR,Franca,MP Vila Santa Cruz FRC,,,left_only,True,False,False,BR | Franca | MP Vila Santa Cruz FRC
+BR,Franca,MP Vila Santa Maria FRC,,,left_only,True,False,False,BR | Franca | MP Vila Santa Maria FRC
+BR,Goiânia,GO - GYN - Centro,Non Wealthy,Not Prioritized,both,True,True,True,BR | Goiânia | GO - GYN - Centro
+BR,Goiânia,GO - GYN - Jd. Novo Mundo,Wealthy,Not Prioritized,both,True,True,True,BR | Goiânia | GO - GYN - Jd. Novo Mundo
+BR,Grande São Paulo,Barra_funda/Lapa,Wealthy,High Priority,both,True,True,True,BR | Grande São Paulo | Barra_funda/Lapa
+BR,Grande São Paulo,Itaquaquecetuba,,,left_only,True,False,False,BR | Grande São Paulo | Itaquaquecetuba
+BR,Grande São Paulo,Jardins/Pinheiros,Wealthy,High Priority,both,True,True,True,BR | Grande São Paulo | Jardins/Pinheiros
+BR,Grande São Paulo,SP - BAR - Barueri,Non Wealthy,Not Prioritized,both,True,True,True,BR | Grande São Paulo | SP - BAR - Barueri
+BR,Grande São Paulo,SP - CPB - Carapicuíba,Non Wealthy,Not Prioritized,both,True,True,True,BR | Grande São Paulo | SP - CPB - Carapicuíba
+BR,Grande São Paulo,SP - GRU - Centro,Non Wealthy,Not Prioritized,both,True,True,True,BR | Grande São Paulo | SP - GRU - Centro
+BR,Grande São Paulo,SP - GRU - Jardim Matarazzo,Non Wealthy,Not Prioritized,both,True,True,True,BR | Grande São Paulo | SP - GRU - Jardim Matarazzo
+BR,Grande São Paulo,SP - GRU - Jardim Pres. Dutra,Non Wealthy,Not Prioritized,both,True,True,True,BR | Grande São Paulo | SP - GRU - Jardim Pres. Dutra
+BR,Grande São Paulo,SP - OSC - Baronesa/Jardim Elvira,Non Wealthy,Not Prioritized,both,True,True,True,BR | Grande São Paulo | SP - OSC - Baronesa/Jardim Elvira
+BR,Grande São Paulo,SP - OSC - Osasco,Non Wealthy,Prioritized,both,True,True,True,BR | Grande São Paulo | SP - OSC - Osasco
+BR,Grande São Paulo,SP - SBC - Baeta/Santo André,Non Wealthy,Prioritized,both,True,True,True,BR | Grande São Paulo | SP - SBC - Baeta/Santo André
+BR,Grande São Paulo,SP - SCS - São Caetano/Sacomã,Non Wealthy,Prioritized,both,True,True,True,BR | Grande São Paulo | SP - SCS - São Caetano/Sacomã
+BR,Grande São Paulo,SP - SP - Campo Limpo/Capão,Non Wealthy,Prioritized,both,True,True,True,BR | Grande São Paulo | SP - SP - Campo Limpo/Capão
+BR,Grande São Paulo,SP - SP - Cantareira,,,left_only,True,False,False,BR | Grande São Paulo | SP - SP - Cantareira
+BR,Grande São Paulo,SP - SP - Granja Viana,Non Wealthy,Not Prioritized,both,True,True,True,BR | Grande São Paulo | SP - SP - Granja Viana
+BR,Grande São Paulo,SP - SP - Itaim Bibi,Wealthy,High Priority,both,True,True,True,BR | Grande São Paulo | SP - SP - Itaim Bibi
+BR,Grande São Paulo,SP - SP - Itaquera,Non Wealthy,Not Prioritized,both,True,True,True,BR | Grande São Paulo | SP - SP - Itaquera
+BR,Grande São Paulo,SP - SP - Jaguará/Pirituba,Non Wealthy,Not Prioritized,both,True,True,True,BR | Grande São Paulo | SP - SP - Jaguará/Pirituba
+BR,Grande São Paulo,SP - SP - Jardim Sao Luis,Non Wealthy,Not Prioritized,both,True,True,True,BR | Grande São Paulo | SP - SP - Jardim Sao Luis
+BR,Grande São Paulo,SP - SP - Limao/Casa Verde,Non Wealthy,Prioritized,both,True,True,True,BR | Grande São Paulo | SP - SP - Limao/Casa Verde
+BR,Grande São Paulo,SP - SP - Mandaqui,Non Wealthy,Not Prioritized,both,True,True,True,BR | Grande São Paulo | SP - SP - Mandaqui
+BR,Grande São Paulo,SP - SP - Mooca/Tatuapé,Wealthy,High Priority,both,True,True,True,BR | Grande São Paulo | SP - SP - Mooca/Tatuapé
+BR,Grande São Paulo,SP - SP - Morumbi/Vila Andrade,Wealthy,High Priority,both,True,True,True,BR | Grande São Paulo | SP - SP - Morumbi/Vila Andrade
+BR,Grande São Paulo,SP - SP - Raposo/Rio Pequeno,Non Wealthy,Prioritized,both,True,True,True,BR | Grande São Paulo | SP - SP - Raposo/Rio Pequeno
+BR,Grande São Paulo,SP - SP - Santana/Tucuruvi,Non Wealthy,Prioritized,both,True,True,True,BR | Grande São Paulo | SP - SP - Santana/Tucuruvi
+BR,Grande São Paulo,SP - SP - Santo Amaro/Jabaquara,Non Wealthy,High Priority,both,True,True,True,BR | Grande São Paulo | SP - SP - Santo Amaro/Jabaquara
+BR,Grande São Paulo,SP - SP - Socorro/Cidade Dutra,Non Wealthy,Not Prioritized,both,True,True,True,BR | Grande São Paulo | SP - SP - Socorro/Cidade Dutra
+BR,Grande São Paulo,SP - SP - Tremembe,Non Wealthy,Not Prioritized,both,True,True,True,BR | Grande São Paulo | SP - SP - Tremembe
+BR,Grande São Paulo,SP - SP - Vila Formosa/Carrao,Non Wealthy,Prioritized,both,True,True,True,BR | Grande São Paulo | SP - SP - Vila Formosa/Carrao
+BR,Grande São Paulo,SP - SP - Vila Matilde/Penha,Non Wealthy,Not Prioritized,both,True,True,True,BR | Grande São Paulo | SP - SP - Vila Matilde/Penha
+BR,Grande São Paulo,SP - SP - Vila Medeiros/Vila Maria,Non Wealthy,Not Prioritized,both,True,True,True,BR | Grande São Paulo | SP - SP - Vila Medeiros/Vila Maria
+BR,Grande São Paulo,Se/Ipiranga,Non Wealthy,Prioritized,both,True,True,True,BR | Grande São Paulo | Se/Ipiranga
+BR,Guaruja,Guarujá MP,Non Wealthy,Not Prioritized,both,True,True,True,BR | Guaruja | Guarujá MP
+BR,Hortolândia,DOM PARQUE HORTOLANDIA HOR,Non Wealthy,Not Prioritized,both,True,True,True,BR | Hortolândia | DOM PARQUE HORTOLANDIA HOR
+BR,Indaiatuba,Centro - IND,Non Wealthy,Not Prioritized,both,True,True,True,BR | Indaiatuba | Centro - IND
+BR,Indaiatuba,Expansao Jardim Regina - IND,,,left_only,True,False,False,BR | Indaiatuba | Expansao Jardim Regina - IND
+BR,Indaiatuba,Expansao Vila Costa e Silva - IND,,,left_only,True,False,False,BR | Indaiatuba | Expansao Vila Costa e Silva - IND
+BR,Indaiatuba,Jardim Itamaraca - IND,,,left_only,True,False,False,BR | Indaiatuba | Jardim Itamaraca - IND
+BR,Indaiatuba,Parque Boa EsperanÃƒÂ§a - IND,,,left_only,True,False,False,BR | Indaiatuba | Parque Boa EsperanÃƒÂ§a - IND
+BR,Indaiatuba,Residencial Duas Marias - IND,,,left_only,True,False,False,BR | Indaiatuba | Residencial Duas Marias - IND
+BR,Itabuna,PH Itabuna ITA,,,left_only,True,False,False,BR | Itabuna | PH Itabuna ITA
+BR,Itajai,BRZ Itajaí ITJ,Non Wealthy,Not Prioritized,both,True,True,True,BR | Itajai | BRZ Itajaí ITJ
+BR,Itanhaem,Itanhaem,,,left_only,True,False,False,BR | Itanhaem | Itanhaem
+BR,Itapema,PPR Itapema EMA,,,left_only,True,False,False,BR | Itapema | PPR Itapema EMA
+BR,Itu,Itu,,,left_only,True,False,False,BR | Itu | Itu
+BR,Jaragua Do Sul,DOM VILA BAEPENDI JAR,,,left_only,True,False,False,BR | Jaragua Do Sul | DOM VILA BAEPENDI JAR
+BR,Joinville,Joinville - BAO VISTA,,,left_only,True,False,False,BR | Joinville | Joinville - BAO VISTA
+BR,Joinville,Joinville - FATIMA,,,left_only,True,False,False,BR | Joinville | Joinville - FATIMA
+BR,Joinville,Joinville - NOVA BRASILIA,,,left_only,True,False,False,BR | Joinville | Joinville - NOVA BRASILIA
+BR,Joinville,MP América/Saguaçu JOI,,,left_only,True,False,False,BR | Joinville | MP América/Saguaçu JOI
+BR,Joinville,MP Atiradores JOI,Non Wealthy,Not Prioritized,both,True,True,True,BR | Joinville | MP Atiradores JOI
+BR,Joinville,MP Bom Retiro JOI,,,left_only,True,False,False,BR | Joinville | MP Bom Retiro JOI
+BR,Joinville,MP Bom Retiro JOI 2,,,left_only,True,False,False,BR | Joinville | MP Bom Retiro JOI 2
+BR,Joinville,MP Glória JOI,Non Wealthy,Not Prioritized,both,True,True,True,BR | Joinville | MP Glória JOI
+BR,João Pessoa,PB - JPA - João Pessoa,Non Wealthy,Not Prioritized,both,True,True,True,BR | João Pessoa | PB - JPA - João Pessoa
+BR,Juiz De Fora,MG - JDF - Juiz de Fora,Non Wealthy,Not Prioritized,both,True,True,True,BR | Juiz De Fora | MG - JDF - Juiz de Fora
+BR,Jundiai,Fazenda Grande,Non Wealthy,Not Prioritized,both,True,True,True,BR | Jundiai | Fazenda Grande
+BR,Jundiai,SP - JUN - Jundiaí,Non Wealthy,Not Prioritized,both,True,True,True,BR | Jundiai | SP - JUN - Jundiaí
+BR,Jundiai,Varzea Paulista,Non Wealthy,Not Prioritized,both,True,True,True,BR | Jundiai | Varzea Paulista
+BR,Leme,Leme,,,left_only,True,False,False,BR | Leme | Leme
+BR,Limeira,FS JARDIM MARIA FLORA LIM,,,left_only,True,False,False,BR | Limeira | FS JARDIM MARIA FLORA LIM
+BR,Limeira,FS PARQUE REAL LIM,,,left_only,True,False,False,BR | Limeira | FS PARQUE REAL LIM
+BR,Limeira,FS VILA ESTEVE LIM,,,left_only,True,False,False,BR | Limeira | FS VILA ESTEVE LIM
+BR,Limeira,MP CHÁRACA BOA VISTA GRAMINHA  LIM,,,left_only,True,False,False,BR | Limeira | MP CHÁRACA BOA VISTA GRAMINHA  LIM
+BR,Limeira,MP JARDIM SANTO ANDRÉ LIM,,,left_only,True,False,False,BR | Limeira | MP JARDIM SANTO ANDRÉ LIM
+BR,Limeira,MP VILA ANITA LIM,Non Wealthy,Not Prioritized,both,True,True,True,BR | Limeira | MP VILA ANITA LIM
+BR,Limeira,MP VILA CASTELAR LIM,,,left_only,True,False,False,BR | Limeira | MP VILA CASTELAR LIM
+BR,Limeira,MP VILA LIMEIRANEA LIM,,,left_only,True,False,False,BR | Limeira | MP VILA LIMEIRANEA LIM
+BR,Londrina,Cinco Conjuntos,Non Wealthy,Not Prioritized,both,True,True,True,BR | Londrina | Cinco Conjuntos
+BR,Londrina,Leonor,Non Wealthy,Not Prioritized,both,True,True,True,BR | Londrina | Leonor
+BR,Londrina,PR - LND - Londrina,Non Wealthy,Not Prioritized,both,True,True,True,BR | Londrina | PR - LND - Londrina
+BR,Macae,MP Centro/Imbetiba MEA,,,left_only,True,False,False,BR | Macae | MP Centro/Imbetiba MEA
+BR,Macae,MP Granja dos Cavaleiros MEA,,,left_only,True,False,False,BR | Macae | MP Granja dos Cavaleiros MEA
+BR,Macae,MP Riviera Fluminense/Praia Campista MEA,Non Wealthy,Not Prioritized,both,True,True,True,BR | Macae | MP Riviera Fluminense/Praia Campista MEA
+BR,Maceio,AL - MCZ - Maceió,Non Wealthy,Not Prioritized,both,True,True,True,BR | Maceio | AL - MCZ - Maceió
+BR,Manaus,Manaus FS,,,left_only,True,False,False,BR | Manaus | Manaus FS
+BR,Manaus,Manaus MP,,,left_only,True,False,False,BR | Manaus | Manaus MP
+BR,Marilia,FS Alto Cafezal/Montolar/Santa Olivia - MII,,,left_only,True,False,False,BR | Marilia | FS Alto Cafezal/Montolar/Santa Olivia - MII
+BR,Marilia,FS Jardim Tangara/Banzato - MII,,,left_only,True,False,False,BR | Marilia | FS Jardim Tangara/Banzato - MII
+BR,Maringa,FS Jardim Universitário/Zona 7/Jardim Ipiranga MGF,Non Wealthy,Not Prioritized,both,True,True,True,BR | Maringa | FS Jardim Universitário/Zona 7/Jardim Ipiranga MGF
+BR,Maringa,FS Zona 01/Zona 02/Zona 03/Zona 04 MGF,,,left_only,True,False,False,BR | Maringa | FS Zona 01/Zona 02/Zona 03/Zona 04 MGF
+BR,Maringa,MP Jardim Aclimação/Vila Bosque/Vila Marumby/Chácara Paulista MGF,Non Wealthy,Not Prioritized,both,True,True,True,BR | Maringa | MP Jardim Aclimação/Vila Bosque/Vila Marumby/Chácara Paulista MGF
+BR,Maringa,MP Jardim Alvorada/Jardim Pinheiros/Jardim Oasis/Jardim Dourados/Jardim Tupinamba/Vila Morangueira MGF,,,left_only,True,False,False,BR | Maringa | MP Jardim Alvorada/Jardim Pinheiros/Jardim Oasis/Jardim Dourados/Jardim Tupinamba/Vila Morangueira MGF
+BR,Maringa,MP Tropical/Vila Vardelina/Jardim Imperial 1 y 2/ Parque Res. Cidade Nova MGF,,,left_only,True,False,False,BR | Maringa | MP Tropical/Vila Vardelina/Jardim Imperial 1 y 2/ Parque Res. Cidade Nova MGF
+BR,Maringa,MP Vila Santa Izabel/Jardim Los Angeles/Jardim Maravilha MGF,,,left_only,True,False,False,BR | Maringa | MP Vila Santa Izabel/Jardim Los Angeles/Jardim Maravilha MGF
+BR,Maringa,Maringá - JARDIM AURORA,Non Wealthy,Not Prioritized,both,True,True,True,BR | Maringa | Maringá - JARDIM AURORA
+BR,Maringa,Maringá - RES. ICARO,,,left_only,True,False,False,BR | Maringa | Maringá - RES. ICARO
+BR,Maringa,Maringá - VILLA EMILIA,,,left_only,True,False,False,BR | Maringa | Maringá - VILLA EMILIA
+BR,Maringa,PARQUE DAS GREVILEAS,,,left_only,True,False,False,BR | Maringa | PARQUE DAS GREVILEAS
+BR,Mogi Das Cruzes,Centro - MOG,Non Wealthy,Not Prioritized,both,True,True,True,BR | Mogi Das Cruzes | Centro - MOG
+BR,Mogi Das Cruzes,Expansao Centro Sul - MOG,,,left_only,True,False,False,BR | Mogi Das Cruzes | Expansao Centro Sul - MOG
+BR,Mogi Das Cruzes,Expansao Yotsu - MOG,,,left_only,True,False,False,BR | Mogi Das Cruzes | Expansao Yotsu - MOG
+BR,Mogi Das Cruzes,Mogi Das Cruzes,,,left_only,True,False,False,BR | Mogi Das Cruzes | Mogi Das Cruzes
+BR,Mogi Das Cruzes,Vila Natal - MOG,,,left_only,True,False,False,BR | Mogi Das Cruzes | Vila Natal - MOG
+BR,Mogi Guaçu,Mogi Guaçu MP,,,left_only,True,False,False,BR | Mogi Guaçu | Mogi Guaçu MP
+BR,Montes Claros,MP CIDADE SANTA MARIA MON 1,,,left_only,True,False,False,BR | Montes Claros | MP CIDADE SANTA MARIA MON 1
+BR,Montes Claros,MP MELO MON,,,left_only,True,False,False,BR | Montes Claros | MP MELO MON
+BR,Montes Claros,MP SANTA RITA MON,,,left_only,True,False,False,BR | Montes Claros | MP SANTA RITA MON
+BR,Natal,RN - NAT - Parnamirim/Centro,Non Wealthy,Not Prioritized,both,True,True,True,BR | Natal | RN - NAT - Parnamirim/Centro
+BR,Natal,RN - NAT - Zona Leste/Zona Oeste,Wealthy,Not Prioritized,both,True,True,True,BR | Natal | RN - NAT - Zona Leste/Zona Oeste
+BR,Natal,RN - NAT - Zona Norte,Non Wealthy,Not Prioritized,both,True,True,True,BR | Natal | RN - NAT - Zona Norte
+BR,Natal,RN - NAT - Zona Sul,Non Wealthy,Not Prioritized,both,True,True,True,BR | Natal | RN - NAT - Zona Sul
+BR,Niteroi,Barreto,Non Wealthy,Not Prioritized,both,True,True,True,BR | Niteroi | Barreto
+BR,Niteroi,Centro / Icaraí,Wealthy,Not Prioritized,both,True,True,True,BR | Niteroi | Centro / Icaraí
+BR,Niteroi,Piratininga / Itaipu,Non Wealthy,Not Prioritized,both,True,True,True,BR | Niteroi | Piratininga / Itaipu
+BR,Niteroi,Regiao_oceanica,Non Wealthy,Not Prioritized,both,True,True,True,BR | Niteroi | Regiao_oceanica
+BR,Niteroi,Santa_Rosa,Wealthy,Not Prioritized,both,True,True,True,BR | Niteroi | Santa_Rosa
+BR,Niteroi,Sao_Francisco,Wealthy,Not Prioritized,both,True,True,True,BR | Niteroi | Sao_Francisco
+BR,Niteroi,São Gonçalo,Non Wealthy,Not Prioritized,both,True,True,True,BR | Niteroi | São Gonçalo
+BR,Nova Friburgo,DOM SUIÇO NFB,,,left_only,True,False,False,BR | Nova Friburgo | DOM SUIÇO NFB
+BR,Novo Hamburgo,MP Ideal/Ouro Branco/Pátria Amada NHA,,,left_only,True,False,False,BR | Novo Hamburgo | MP Ideal/Ouro Branco/Pátria Amada NHA
+BR,Novo Hamburgo,MP Operário/Guarani/Vila Nova NHA,,,left_only,True,False,False,BR | Novo Hamburgo | MP Operário/Guarani/Vila Nova NHA
+BR,Novo Hamburgo,MP Ricão/Petrópolis/Primavera NHA,,,left_only,True,False,False,BR | Novo Hamburgo | MP Ricão/Petrópolis/Primavera NHA
+BR,Novo Hamburgo,Novo Hamburgo MP,Non Wealthy,Not Prioritized,both,True,True,True,BR | Novo Hamburgo | Novo Hamburgo MP
+BR,Other,BA - SSA - Imbui Piatã,,,left_only,True,False,False,BR | Other | BA - SSA - Imbui Piatã
+BR,Other,DF - BSB - Gama,,,left_only,True,False,False,BR | Other | DF - BSB - Gama
+BR,Other,DF - BSB - Águas Claras,,,left_only,True,False,False,BR | Other | DF - BSB - Águas Claras
+BR,Other,Other,,,left_only,True,False,False,BR | Other | Other
+BR,Other,PB - JPA - João Pessoa,,,left_only,True,False,False,BR | Other | PB - JPA - João Pessoa
+BR,Other,Praia da Costa - Vila Velha,,,left_only,True,False,False,BR | Other | Praia da Costa - Vila Velha
+BR,Other,RS - CAN - Canoas,,,left_only,True,False,False,BR | Other | RS - CAN - Canoas
+BR,Other,RS - POA - Passo da Areia,,,left_only,True,False,False,BR | Other | RS - POA - Passo da Areia
+BR,Other,SP - BAR - Alphaville,,,left_only,True,False,False,BR | Other | SP - BAR - Alphaville
+BR,Other,SP - BAR - Barueri,,,left_only,True,False,False,BR | Other | SP - BAR - Barueri
+BR,Other,SP - DIA - Diadema 2,,,left_only,True,False,False,BR | Other | SP - DIA - Diadema 2
+BR,Other,SP - GRU - Aeroporto,,,left_only,True,False,False,BR | Other | SP - GRU - Aeroporto
+BR,Other,SP - GRU - Centro,,,left_only,True,False,False,BR | Other | SP - GRU - Centro
+BR,Other,SP - GRU - Jardim Matarazzo,,,left_only,True,False,False,BR | Other | SP - GRU - Jardim Matarazzo
+BR,Other,SP - GRU - Jardim Nova Cidade,,,left_only,True,False,False,BR | Other | SP - GRU - Jardim Nova Cidade
+BR,Other,SP - GRU - Jardim Pres. Dutra,,,left_only,True,False,False,BR | Other | SP - GRU - Jardim Pres. Dutra
+BR,Other,SP - JUN - Jundiaí,,,left_only,True,False,False,BR | Other | SP - JUN - Jundiaí
+BR,Other,SP - OSC - Baronesa/Jardim Elvira,,,left_only,True,False,False,BR | Other | SP - OSC - Baronesa/Jardim Elvira
+BR,Other,SP - SBC - Campestre / Jardim,,,left_only,True,False,False,BR | Other | SP - SBC - Campestre / Jardim
+BR,Other,SP - SP - Brasilandia,,,left_only,True,False,False,BR | Other | SP - SP - Brasilandia
+BR,Other,SP - SP - Cantareira,,,left_only,True,False,False,BR | Other | SP - SP - Cantareira
+BR,Other,SP - SP - Granja Viana,,,left_only,True,False,False,BR | Other | SP - SP - Granja Viana
+BR,Other,SP - SP - Parque do Carmo,,,left_only,True,False,False,BR | Other | SP - SP - Parque do Carmo
+BR,Other,SP - SP - Santo Amaro/Jabaquara,,,left_only,True,False,False,BR | Other | SP - SP - Santo Amaro/Jabaquara
+BR,Other,SP - SP - Vila Matilde/Penha,,,left_only,True,False,False,BR | Other | SP - SP - Vila Matilde/Penha
+BR,Other,SP - SP - Vila Medeiros/Vila Maria,,,left_only,True,False,False,BR | Other | SP - SP - Vila Medeiros/Vila Maria
+BR,Other,Vila Velha MP,,,left_only,True,False,False,BR | Other | Vila Velha MP
+BR,Other,Vitoria FS,,,left_only,True,False,False,BR | Other | Vitoria FS
+BR,Other,Vitoria MP,,,left_only,True,False,False,BR | Other | Vitoria MP
+BR,Other,ce_for_centro/fatima/parquelandia,,,left_only,True,False,False,BR | Other | ce_for_centro/fatima/parquelandia
+BR,Other,ce_for_dunas/mdb/p_do_futuro/porto,,,left_only,True,False,False,BR | Other | ce_for_dunas/mdb/p_do_futuro/porto
+BR,Other,ce_for_e_queiroz/cambeba/cid_dos_fun,,,left_only,True,False,False,BR | Other | ce_for_e_queiroz/cambeba/cid_dos_fun
+BR,Other,ce_for_messejana/jangurussu,,,left_only,True,False,False,BR | Other | ce_for_messejana/jangurussu
+BR,Other,ce_for_passare/modubim,,,left_only,True,False,False,BR | Other | ce_for_passare/modubim
+BR,Ourinhos,MP JARDIM BRILHANTE OUR,,,left_only,True,False,False,BR | Ourinhos | MP JARDIM BRILHANTE OUR
+BR,Ourinhos,MP JARDIM ESTORIL OUR,,,left_only,True,False,False,BR | Ourinhos | MP JARDIM ESTORIL OUR
+BR,Ourinhos,MP VILA NOVA SÁ OUR 1,,,left_only,True,False,False,BR | Ourinhos | MP VILA NOVA SÁ OUR 1
+BR,Passo Fundo,Passo Fundo Microzona,,,left_only,True,False,False,BR | Passo Fundo | Passo Fundo Microzona
+BR,Patos De Minas,Patos de Minas,,,left_only,True,False,False,BR | Patos De Minas | Patos de Minas
+BR,Paulinia,DOM JARDIM AMERICA PAU,,,left_only,True,False,False,BR | Paulinia | DOM JARDIM AMERICA PAU
+BR,Petropolis,DOM DUCHAS PET,,,left_only,True,False,False,BR | Petropolis | DOM DUCHAS PET
+BR,Piracicaba,Piracicaba,Non Wealthy,Not Prioritized,both,True,True,True,BR | Piracicaba | Piracicaba
+BR,Piracicaba,Piracicaba MP,,,left_only,True,False,False,BR | Piracicaba | Piracicaba MP
+BR,Porto Alegre,RS - POA - Leste,Non Wealthy,Not Prioritized,both,True,True,True,BR | Porto Alegre | RS - POA - Leste
+BR,Porto Alegre,RS - POA - Moinhos de Vento,Wealthy,Prioritized,both,True,True,True,BR | Porto Alegre | RS - POA - Moinhos de Vento
+BR,Porto Alegre,RS - POA - Navegantes,Non Wealthy,Not Prioritized,both,True,True,True,BR | Porto Alegre | RS - POA - Navegantes
+BR,Porto Alegre,RS - POA - Partenon,Non Wealthy,Not Prioritized,both,True,True,True,BR | Porto Alegre | RS - POA - Partenon
+BR,Porto Alegre,RS - POA - Passo da Areia,Non Wealthy,Not Prioritized,both,True,True,True,BR | Porto Alegre | RS - POA - Passo da Areia
+BR,Porto Alegre,RS - POA - Sarandi,Non Wealthy,Not Prioritized,both,True,True,True,BR | Porto Alegre | RS - POA - Sarandi
+BR,Porto Alegre,RS - POA - Sul,Non Wealthy,Not Prioritized,both,True,True,True,BR | Porto Alegre | RS - POA - Sul
+BR,Porto Seguro,DOM PORTO SEGURO PRS,,,left_only,True,False,False,BR | Porto Seguro | DOM PORTO SEGURO PRS
+BR,Porto Velho,MP Embratel PVH,,,left_only,True,False,False,BR | Porto Velho | MP Embratel PVH
+BR,Porto Velho,MP Pedrinhas/Jardim América PVH,,,left_only,True,False,False,BR | Porto Velho | MP Pedrinhas/Jardim América PVH
+BR,Poços De Caldas,Country Club - Pocos de Caldas,,,left_only,True,False,False,BR | Poços De Caldas | Country Club - Pocos de Caldas
+BR,Poços De Caldas,MG -PDC - Centro,,,left_only,True,False,False,BR | Poços De Caldas | MG -PDC - Centro
+BR,Presidente Prudente,BRZ Presidente Prudente PDT,,,left_only,True,False,False,BR | Presidente Prudente | BRZ Presidente Prudente PDT
+BR,Recife,PE - JbG - Guararapes,Non Wealthy,Not Prioritized,both,True,True,True,BR | Recife | PE - JbG - Guararapes
+BR,Recife,PE - JbG - Prazeres,Non Wealthy,Not Prioritized,both,True,True,True,BR | Recife | PE - JbG - Prazeres
+BR,Recife,PE - JdG - Piedade/Candeias,Wealthy,Not Prioritized,both,True,True,True,BR | Recife | PE - JdG - Piedade/Candeias
+BR,Recife,PE - OLD - Olinda,Non Wealthy,Not Prioritized,both,True,True,True,BR | Recife | PE - OLD - Olinda
+BR,Recife,PE - OLD - Zona Oeste,Non Wealthy,High Priority,both,True,True,True,BR | Recife | PE - OLD - Zona Oeste
+BR,Recife,PE - REC - Afogados,Non Wealthy,Not Prioritized,both,True,True,True,BR | Recife | PE - REC - Afogados
+BR,Recife,PE - REC - Areia/Ibura/Jordão,Non Wealthy,Not Prioritized,both,True,True,True,BR | Recife | PE - REC - Areia/Ibura/Jordão
+BR,Recife,PE - REC - Centro,Non Wealthy,Prioritized,both,True,True,True,BR | Recife | PE - REC - Centro
+BR,Recife,PE - REC - Estância/Jiquiá,Non Wealthy,Not Prioritized,both,True,True,True,BR | Recife | PE - REC - Estância/Jiquiá
+BR,Recife,PE - REC - Jardim São Paulo,Non Wealthy,Not Prioritized,both,True,True,True,BR | Recife | PE - REC - Jardim São Paulo
+BR,Recife,PE - REC - Zona Norte,Wealthy,High Priority,both,True,True,True,BR | Recife | PE - REC - Zona Norte
+BR,Recife,PE - REC - Zona Sul,Wealthy,High Priority,both,True,True,True,BR | Recife | PE - REC - Zona Sul
+BR,Resende,DOM BARBOSA LIMA RES,,,left_only,True,False,False,BR | Resende | DOM BARBOSA LIMA RES
+BR,Ribeirão Preto,SP - RAO - Norte,Non Wealthy,Not Prioritized,both,True,True,True,BR | Ribeirão Preto | SP - RAO - Norte
+BR,Ribeirão Preto,SP - RAO - Sul,Non Wealthy,Not Prioritized,both,True,True,True,BR | Ribeirão Preto | SP - RAO - Sul
+BR,Rio Das Ostras,DOM BOCA DA BARRA ROS,,,left_only,True,False,False,BR | Rio Das Ostras | DOM BOCA DA BARRA ROS
+BR,Rio De Janeiro,Bangu,Non Wealthy,Not Prioritized,both,True,True,True,BR | Rio De Janeiro | Bangu
+BR,Rio De Janeiro,Barra,Wealthy,Prioritized,both,True,True,True,BR | Rio De Janeiro | Barra
+BR,Rio De Janeiro,Belford Roxo,Non Wealthy,Not Prioritized,both,True,True,True,BR | Rio De Janeiro | Belford Roxo
+BR,Rio De Janeiro,Botafogo,Wealthy,High Priority,both,True,True,True,BR | Rio De Janeiro | Botafogo
+BR,Rio De Janeiro,Cachambi,Non Wealthy,Not Prioritized,both,True,True,True,BR | Rio De Janeiro | Cachambi
+BR,Rio De Janeiro,Campo Grande,Non Wealthy,Not Prioritized,both,True,True,True,BR | Rio De Janeiro | Campo Grande
+BR,Rio De Janeiro,Caxias,Non Wealthy,Not Prioritized,both,True,True,True,BR | Rio De Janeiro | Caxias
+BR,Rio De Janeiro,Centro,Non Wealthy,Prioritized,both,True,True,True,BR | Rio De Janeiro | Centro
+BR,Rio De Janeiro,Cidade Nova,Non Wealthy,Not Prioritized,both,True,True,True,BR | Rio De Janeiro | Cidade Nova
+BR,Rio De Janeiro,Copacabana,Wealthy,High Priority,both,True,True,True,BR | Rio De Janeiro | Copacabana
+BR,Rio De Janeiro,DOM POSTO MARICA MAC,,,left_only,True,False,False,BR | Rio De Janeiro | DOM POSTO MARICA MAC
+BR,Rio De Janeiro,Flamengo,Wealthy,Prioritized,both,True,True,True,BR | Rio De Janeiro | Flamengo
+BR,Rio De Janeiro,Fregesia,Wealthy,Not Prioritized,both,True,True,True,BR | Rio De Janeiro | Fregesia
+BR,Rio De Janeiro,Gavea,Wealthy,Prioritized,both,True,True,True,BR | Rio De Janeiro | Gavea
+BR,Rio De Janeiro,Ilha do Governador,Wealthy,Not Prioritized,both,True,True,True,BR | Rio De Janeiro | Ilha do Governador
+BR,Rio De Janeiro,Ipanema,Wealthy,High Priority,both,True,True,True,BR | Rio De Janeiro | Ipanema
+BR,Rio De Janeiro,Jacarepagua,Wealthy,Not Prioritized,both,True,True,True,BR | Rio De Janeiro | Jacarepagua
+BR,Rio De Janeiro,Jardim Oceanico,Wealthy,Prioritized,both,True,True,True,BR | Rio De Janeiro | Jardim Oceanico
+BR,Rio De Janeiro,Leblon,Wealthy,High Priority,both,True,True,True,BR | Rio De Janeiro | Leblon
+BR,Rio De Janeiro,Maracana,Non Wealthy,Prioritized,both,True,True,True,BR | Rio De Janeiro | Maracana
+BR,Rio De Janeiro,Meier,Non Wealthy,Not Prioritized,both,True,True,True,BR | Rio De Janeiro | Meier
+BR,Rio De Janeiro,Méier Norte,Non Wealthy,Not Prioritized,both,True,True,True,BR | Rio De Janeiro | Méier Norte
+BR,Rio De Janeiro,Nilópolis / Mesquita,Non Wealthy,Not Prioritized,both,True,True,True,BR | Rio De Janeiro | Nilópolis / Mesquita
+BR,Rio De Janeiro,Nova iguaçu,Non Wealthy,Not Prioritized,both,True,True,True,BR | Rio De Janeiro | Nova iguaçu
+BR,Rio De Janeiro,Oswaldo Cruz,Non Wealthy,Not Prioritized,both,True,True,True,BR | Rio De Janeiro | Oswaldo Cruz
+BR,Rio De Janeiro,Piedade,Non Wealthy,Not Prioritized,both,True,True,True,BR | Rio De Janeiro | Piedade
+BR,Rio De Janeiro,Praia da Macumba,Wealthy,Prioritized,both,True,True,True,BR | Rio De Janeiro | Praia da Macumba
+BR,Rio De Janeiro,Recreio,Wealthy,Not Prioritized,both,True,True,True,BR | Rio De Janeiro | Recreio
+BR,Rio De Janeiro,Reserva,Non Wealthy,Prioritized,both,True,True,True,BR | Rio De Janeiro | Reserva
+BR,Rio De Janeiro,Rio das Pedras,Wealthy,Not Prioritized,both,True,True,True,BR | Rio De Janeiro | Rio das Pedras
+BR,Rio De Janeiro,Sao Conrado,Wealthy,Prioritized,both,True,True,True,BR | Rio De Janeiro | Sao Conrado
+BR,Rio De Janeiro,Sao Cristovao,Non Wealthy,Not Prioritized,both,True,True,True,BR | Rio De Janeiro | Sao Cristovao
+BR,Rio De Janeiro,Taquara,Wealthy,Not Prioritized,both,True,True,True,BR | Rio De Janeiro | Taquara
+BR,Rio De Janeiro,Tijuca,Wealthy,High Priority,both,True,True,True,BR | Rio De Janeiro | Tijuca
+BR,Rio De Janeiro,Vargem Pequena,Wealthy,Not Prioritized,both,True,True,True,BR | Rio De Janeiro | Vargem Pequena
+BR,Salvador,BA - LDF - Lauro de Freitas,Non Wealthy,Not Prioritized,both,True,True,True,BR | Salvador | BA - LDF - Lauro de Freitas
+BR,Salvador,BA - SSA - Barra / Ondina,Non Wealthy,Not Prioritized,both,True,True,True,BR | Salvador | BA - SSA - Barra / Ondina
+BR,Salvador,BA - SSA - Imbui Piatã,Non Wealthy,Not Prioritized,both,True,True,True,BR | Salvador | BA - SSA - Imbui Piatã
+BR,Salvador,BA - SSA - Pituba,Non Wealthy,Not Prioritized,both,True,True,True,BR | Salvador | BA - SSA - Pituba
+BR,Salvador,BA - SSA - Rio Vermelho / Horto Florestal,Non Wealthy,Not Prioritized,both,True,True,True,BR | Salvador | BA - SSA - Rio Vermelho / Horto Florestal
+BR,Santos,DOM Canto do Forte PRG,Non Wealthy,Not Prioritized,both,True,True,True,BR | Santos | DOM Canto do Forte PRG
+BR,Santos,Jardim Bechara,,,left_only,True,False,False,BR | Santos | Jardim Bechara
+BR,Santos,SP - SSZ - Santos / São Vicente,Non Wealthy,Not Prioritized,both,True,True,True,BR | Santos | SP - SSZ - Santos / São Vicente
+BR,Santos,Sitio Do Campo,,,left_only,True,False,False,BR | Santos | Sitio Do Campo
+BR,Santos,Vilao Sao Jorge,Non Wealthy,Not Prioritized,both,True,True,True,BR | Santos | Vilao Sao Jorge
+BR,Sertãozinho,Sertãozinho MP,,,left_only,True,False,False,BR | Sertãozinho | Sertãozinho MP
+BR,Sorocaba,SP - SOR - Sorocaba,Non Wealthy,Not Prioritized,both,True,True,True,BR | Sorocaba | SP - SOR - Sorocaba
+BR,Sumare,DOM VILA SANTANA SUM,,,left_only,True,False,False,BR | Sumare | DOM VILA SANTANA SUM
+BR,São Carlos,Jd Parque Sisi - QSC,,,left_only,True,False,False,BR | São Carlos | Jd Parque Sisi - QSC
+BR,São Carlos,Parque Primavera - QSC,,,left_only,True,False,False,BR | São Carlos | Parque Primavera - QSC
+BR,São Carlos,USP - QSC,,,left_only,True,False,False,BR | São Carlos | USP - QSC
+BR,São Carlos,Vila Nery - QSC,,,left_only,True,False,False,BR | São Carlos | Vila Nery - QSC
+BR,São Jose Do Rio Preto,SP - SJR - São José do Rio Preto,Non Wealthy,Not Prioritized,both,True,True,True,BR | São Jose Do Rio Preto | SP - SJR - São José do Rio Preto
+BR,São Jose Dos Campos,SP - SJC - São José dos Campos,Non Wealthy,Not Prioritized,both,True,True,True,BR | São Jose Dos Campos | SP - SJC - São José dos Campos
+BR,São Luis,ALTO DO PINHO,,,left_only,True,False,False,BR | São Luis | ALTO DO PINHO
+BR,São Luis,JARDIM EL DORADO,,,left_only,True,False,False,BR | São Luis | JARDIM EL DORADO
+BR,São Luis,MP Jardim Renascença SLZ,,,left_only,True,False,False,BR | São Luis | MP Jardim Renascença SLZ
+BR,São Luis,MP Ponta do Farol/ Calhau SLZ,,,left_only,True,False,False,BR | São Luis | MP Ponta do Farol/ Calhau SLZ
+BR,São Luis,MP Quintas do Calhau/ Parque Athenas SLZ,,,left_only,True,False,False,BR | São Luis | MP Quintas do Calhau/ Parque Athenas SLZ
+BR,São Luis,MP Vinhais/Jardim Bela Vista SLZ,,,left_only,True,False,False,BR | São Luis | MP Vinhais/Jardim Bela Vista SLZ
+BR,São Luis,SANTA ROSA,,,left_only,True,False,False,BR | São Luis | SANTA ROSA
+BR,São Luis,SAO FRANCISCO,,,left_only,True,False,False,BR | São Luis | SAO FRANCISCO
+BR,São Luis,TURU,,,left_only,True,False,False,BR | São Luis | TURU
+BR,Taubate,Taubaté MP,Non Wealthy,Not Prioritized,both,True,True,True,BR | Taubate | Taubaté MP
+BR,Teresina,PI - THE - Teresina,Non Wealthy,Not Prioritized,both,True,True,True,BR | Teresina | PI - THE - Teresina
+BR,Teresopolis,DOM AGRIÕES TRE,,,left_only,True,False,False,BR | Teresopolis | DOM AGRIÕES TRE
+BR,Uberaba,Uberaba 1,,,left_only,True,False,False,BR | Uberaba | Uberaba 1
+BR,Uberaba,Uberaba 2,,,left_only,True,False,False,BR | Uberaba | Uberaba 2
+BR,Uberlandia,MG - UBE - Uberlândia,Non Wealthy,Not Prioritized,both,True,True,True,BR | Uberlandia | MG - UBE - Uberlândia
+BR,Valinhos,SP - VCP - Valinhos,,,left_only,True,False,False,BR | Valinhos | SP - VCP - Valinhos
+BR,Valparaiso De Goias,DOM CIDADE JARDINS VAL,,,left_only,True,False,False,BR | Valparaiso De Goias | DOM CIDADE JARDINS VAL
+BR,Vila Velha,Vila Velha MP,,,left_only,True,False,False,BR | Vila Velha | Vila Velha MP
+BR,Vinhedo,SP - VCP - Valinhos,,,left_only,True,False,False,BR | Vinhedo | SP - VCP - Valinhos
+BR,Vitoria,Jardim Camburi,,,left_only,True,False,False,BR | Vitoria | Jardim Camburi
+BR,Vitoria,MP CARAPINA GRANDE SER,,,left_only,True,False,False,BR | Vitoria | MP CARAPINA GRANDE SER
+BR,Vitoria,MP JARDIM LIMOEIRO SER,Non Wealthy,Not Prioritized,both,True,True,True,BR | Vitoria | MP JARDIM LIMOEIRO SER
+BR,Vitoria,MP PARQUE RES. LARANJEIRAS 2 SER,,,left_only,True,False,False,BR | Vitoria | MP PARQUE RES. LARANJEIRAS 2 SER
+BR,Vitoria,MP PLANALTO DE CARAPINA SER,,,left_only,True,False,False,BR | Vitoria | MP PLANALTO DE CARAPINA SER
+BR,Vitoria,Vitoria FS,Non Wealthy,Not Prioritized,both,True,True,True,BR | Vitoria | Vitoria FS
+BR,Vitoria,Vitoria MP,,,left_only,True,False,False,BR | Vitoria | Vitoria MP
+BR,Vitoria Da Conquista,DOM BNH VIT,,,left_only,True,False,False,BR | Vitoria Da Conquista | DOM BNH VIT
+BR,Volta Redonda,MP Jardim Amalia VRD,Non Wealthy,Not Prioritized,both,True,True,True,BR | Volta Redonda | MP Jardim Amalia VRD
+BR,Volta Redonda,MP Nossa SRA. das Gracas VRD,,,left_only,True,False,False,BR | Volta Redonda | MP Nossa SRA. das Gracas VRD
+BR,Volta Redonda,MP Santo Agostinho VRD,,,left_only,True,False,False,BR | Volta Redonda | MP Santo Agostinho VRD
+BR,Volta Redonda,MP Tangirinal/ Conforto VRD,,,left_only,True,False,False,BR | Volta Redonda | MP Tangirinal/ Conforto VRD
+CL,Antofagasta,Antofagasta Centro,Non Wealthy,Prioritized,both,True,True,True,CL | Antofagasta | Antofagasta Centro
+CL,Antofagasta,Antofagasta Norte,Non Wealthy,Not Prioritized,both,True,True,True,CL | Antofagasta | Antofagasta Norte
+CL,Antofagasta,Antofagasta Sur,Wealthy,Prioritized,both,True,True,True,CL | Antofagasta | Antofagasta Sur
+CL,Arica,Arica,,,left_only,True,False,False,CL | Arica | Arica
+CL,Buin,Buin centro,,,left_only,True,False,False,CL | Buin | Buin centro
+CL,Buin,Linderos,Non Wealthy,Not Prioritized,both,True,True,True,CL | Buin | Linderos
+CL,Calama,Calama,Wealthy,Not Prioritized,both,True,True,True,CL | Calama | Calama
+CL,Chillan,Chillán,Non Wealthy,Not Prioritized,both,True,True,True,CL | Chillan | Chillán
+CL,Concepcion,Boca Sur,Non Wealthy,Not Prioritized,right_only,False,True,True,CL | Concepcion | Boca Sur
+CL,Concepcion,Conce Centro,Non Wealthy,Prioritized,both,True,True,True,CL | Concepcion | Conce Centro
+CL,Concepcion,San Pedro,Wealthy,Prioritized,both,True,True,True,CL | Concepcion | San Pedro
+CL,Concepcion,Talcahuano,Non Wealthy,Not Prioritized,both,True,True,True,CL | Concepcion | Talcahuano
+CL,Concepcion,Trebol Marina,Non Wealthy,Prioritized,both,True,True,True,CL | Concepcion | Trebol Marina
+CL,Copiapo,Copiapó,Non Wealthy,Not Prioritized,both,True,True,True,CL | Copiapo | Copiapó
+CL,Curico,Curicó,,,left_only,True,False,False,CL | Curico | Curicó
+CL,Iquique,Iquique,Wealthy,Prioritized,both,True,True,True,CL | Iquique | Iquique
+CL,La Serena,Coquimbo,Non Wealthy,Prioritized,both,True,True,True,CL | La Serena | Coquimbo
+CL,La Serena,La_Serena,Non Wealthy,Prioritized,both,True,True,True,CL | La Serena | La_Serena
+CL,La Serena,Las_Compañias,Non Wealthy,Not Prioritized,both,True,True,True,CL | La Serena | Las_Compañias
+CL,Los Andes,Los Andes,,,left_only,True,False,False,CL | Los Andes | Los Andes
+CL,Los Angeles,Los Ángeles,Non Wealthy,Not Prioritized,both,True,True,True,CL | Los Angeles | Los Ángeles
+CL,Melipilla,Melipilla centro,Non Wealthy,Not Prioritized,both,True,True,True,CL | Melipilla | Melipilla centro
+CL,Other,Other,,,left_only,True,False,False,CL | Other | Other
+CL,Puerto Montt,Puerto Montt,Non Wealthy,Prioritized,both,True,True,True,CL | Puerto Montt | Puerto Montt
+CL,Puerto Varas,Puerto Varas,Non Wealthy,Not Prioritized,both,True,True,True,CL | Puerto Varas | Puerto Varas
+CL,Quillota,Quillota,Non Wealthy,Not Prioritized,both,True,True,True,CL | Quillota | Quillota
+CL,Rancagua,Machali,Non Wealthy,Prioritized,both,True,True,True,CL | Rancagua | Machali
+CL,Rancagua,Manzanal,Non Wealthy,Prioritized,both,True,True,True,CL | Rancagua | Manzanal
+CL,Rancagua,Rancagua Centro,Non Wealthy,Prioritized,both,True,True,True,CL | Rancagua | Rancagua Centro
+CL,Santiago De Chile,Cerrillos,Non Wealthy,Prioritized,both,True,True,True,CL | Santiago De Chile | Cerrillos
+CL,Santiago De Chile,Colina,Non Wealthy,Not Prioritized,both,True,True,True,CL | Santiago De Chile | Colina
+CL,Santiago De Chile,Farellones,,,left_only,True,False,False,CL | Santiago De Chile | Farellones
+CL,Santiago De Chile,Independencia,Non Wealthy,Prioritized,both,True,True,True,CL | Santiago De Chile | Independencia
+CL,Santiago De Chile,La Florida San Joaquin,Non Wealthy,High Priority,both,True,True,True,CL | Santiago De Chile | La Florida San Joaquin
+CL,Santiago De Chile,Maipú,Non Wealthy,Prioritized,both,True,True,True,CL | Santiago De Chile | Maipú
+CL,Santiago De Chile,Other,,,left_only,True,False,False,CL | Santiago De Chile | Other
+CL,Santiago De Chile,Población San Joaquin,Non Wealthy,Not Prioritized,both,True,True,True,CL | Santiago De Chile | Población San Joaquin
+CL,Santiago De Chile,Pudahuel,Non Wealthy,Not Prioritized,both,True,True,True,CL | Santiago De Chile | Pudahuel
+CL,Santiago De Chile,Quilicura,Non Wealthy,Not Prioritized,both,True,True,True,CL | Santiago De Chile | Quilicura
+CL,Santiago De Chile,Recoleta,Non Wealthy,Prioritized,both,True,True,True,CL | Santiago De Chile | Recoleta
+CL,Santiago De Chile,Renca,Non Wealthy,Not Prioritized,both,True,True,True,CL | Santiago De Chile | Renca
+CL,Santiago De Chile,San Bernardo,Non Wealthy,Prioritized,both,True,True,True,CL | Santiago De Chile | San Bernardo
+CL,Santiago De Chile,San Carlos de Apoquindo,Wealthy,Prioritized,both,True,True,True,CL | Santiago De Chile | San Carlos de Apoquindo
+CL,Santiago De Chile,Santiago_centro,Non Wealthy,High Priority,both,True,True,True,CL | Santiago De Chile | Santiago_centro
+CL,Santiago De Chile,Santiago_poniente,Non Wealthy,Not Prioritized,both,True,True,True,CL | Santiago De Chile | Santiago_poniente
+CL,Santiago De Chile,Santiago_sur,Non Wealthy,Not Prioritized,both,True,True,True,CL | Santiago De Chile | Santiago_sur
+CL,Santiago De Chile,autopista_central,Non Wealthy,Not Prioritized,both,True,True,True,CL | Santiago De Chile | autopista_central
+CL,Santiago De Chile,chicureo,Wealthy,Not Prioritized,both,True,True,True,CL | Santiago De Chile | chicureo
+CL,Santiago De Chile,la_cisterna_san_miguel,Non Wealthy,High Priority,both,True,True,True,CL | Santiago De Chile | la_cisterna_san_miguel
+CL,Santiago De Chile,la_pintana_el_bosque,Non Wealthy,Prioritized,both,True,True,True,CL | Santiago De Chile | la_pintana_el_bosque
+CL,Santiago De Chile,la_reina_penalolen,Wealthy,High Priority,both,True,True,True,CL | Santiago De Chile | la_reina_penalolen
+CL,Santiago De Chile,las_condes_vitacura,Wealthy,Prioritized,both,True,True,True,CL | Santiago De Chile | las_condes_vitacura
+CL,Santiago De Chile,lo_barnechea,Wealthy,High Priority,both,True,True,True,CL | Santiago De Chile | lo_barnechea
+CL,Santiago De Chile,macul,Non Wealthy,High Priority,both,True,True,True,CL | Santiago De Chile | macul
+CL,Santiago De Chile,puente_alto,Non Wealthy,High Priority,both,True,True,True,CL | Santiago De Chile | puente_alto
+CL,Santiago De Chile,Ñuñoa Providencia,Wealthy,Prioritized,both,True,True,True,CL | Santiago De Chile | Ñuñoa Providencia
+CL,Talca,Talca,Non Wealthy,Not Prioritized,both,True,True,True,CL | Talca | Talca
+CL,Temuco,Temuco_Centro,Non Wealthy,Not Prioritized,both,True,True,True,CL | Temuco | Temuco_Centro
+CL,Temuco,U_Catolica,Non Wealthy,Not Prioritized,both,True,True,True,CL | Temuco | U_Catolica
+CL,Valdivia,Valdivia,,,left_only,True,False,False,CL | Valdivia | Valdivia
+CL,Viña Del Mar,Concón,Wealthy,Prioritized,both,True,True,True,CL | Viña Del Mar | Concón
+CL,Viña Del Mar,Curauma,Non Wealthy,Not Prioritized,both,True,True,True,CL | Viña Del Mar | Curauma
+CL,Viña Del Mar,Interior V región,Non Wealthy,Not Prioritized,both,True,True,True,CL | Viña Del Mar | Interior V región
+CL,Viña Del Mar,Plan Viña,Wealthy,Prioritized,both,True,True,True,CL | Viña Del Mar | Plan Viña
+CL,Viña Del Mar,Reñaca,Wealthy,Prioritized,both,True,True,True,CL | Viña Del Mar | Reñaca
+CL,Viña Del Mar,Valparaíso,Non Wealthy,Prioritized,both,True,True,True,CL | Viña Del Mar | Valparaíso
+CO,Apartado,Apartado,,,left_only,True,False,False,CO | Apartado | Apartado
+CO,Armenia,Armenia Sur,Non Wealthy,Prioritized,both,True,True,True,CO | Armenia | Armenia Sur
+CO,Armenia,Centro,Non Wealthy,Prioritized,both,True,True,True,CO | Armenia | Centro
+CO,Armenia,El Eden,,,left_only,True,False,False,CO | Armenia | El Eden
+CO,Barrancabermeja,Barrancabermeja,Non Wealthy,Not Prioritized,both,True,True,True,CO | Barrancabermeja | Barrancabermeja
+CO,Barranquilla,Barranquilla sur,Non Wealthy,Prioritized,both,True,True,True,CO | Barranquilla | Barranquilla sur
+CO,Barranquilla,Centro y nor occidente,Non Wealthy,High Priority,both,True,True,True,CO | Barranquilla | Centro y nor occidente
+CO,Barranquilla,Concepción,Non Wealthy,Prioritized,both,True,True,True,CO | Barranquilla | Concepción
+CO,Barranquilla,Malambo,Non Wealthy,Not Prioritized,both,True,True,True,CO | Barranquilla | Malambo
+CO,Barranquilla,Miramar y Alamedas,Wealthy,Prioritized,both,True,True,True,CO | Barranquilla | Miramar y Alamedas
+CO,Barranquilla,Parque Alegra,Non Wealthy,Prioritized,both,True,True,True,CO | Barranquilla | Parque Alegra
+CO,Barranquilla,Prado,Wealthy,Prioritized,both,True,True,True,CO | Barranquilla | Prado
+CO,Barranquilla,Riomar,Wealthy,Prioritized,both,True,True,True,CO | Barranquilla | Riomar
+CO,Barranquilla,Soledad,Non Wealthy,Prioritized,both,True,True,True,CO | Barranquilla | Soledad
+CO,Barranquilla,Villa Campestre,Wealthy,Prioritized,both,True,True,True,CO | Barranquilla | Villa Campestre
+CO,Bello,Bello,Non Wealthy,High Priority,both,True,True,True,CO | Bello | Bello
+CO,Bello,Popular,Non Wealthy,Not Prioritized,both,True,True,True,CO | Bello | Popular
+CO,Bogota,Antonio Nariño,Non Wealthy,High Priority,both,True,True,True,CO | Bogota | Antonio Nariño
+CO,Bogota,Arrayanes,Wealthy,Not Prioritized,both,True,True,True,CO | Bogota | Arrayanes
+CO,Bogota,Bosa,Non Wealthy,Prioritized,both,True,True,True,CO | Bogota | Bosa
+CO,Bogota,Calera_arboreto,,,left_only,True,False,False,CO | Bogota | Calera_arboreto
+CO,Bogota,Candelaria,Non Wealthy,High Priority,both,True,True,True,CO | Bogota | Candelaria
+CO,Bogota,Chapinero,Wealthy,Prioritized,both,True,True,True,CO | Bogota | Chapinero
+CO,Bogota,Colina,Wealthy,Prioritized,both,True,True,True,CO | Bogota | Colina
+CO,Bogota,Engativa,Non Wealthy,High Priority,both,True,True,True,CO | Bogota | Engativa
+CO,Bogota,Fontibon,Non Wealthy,High Priority,both,True,True,True,CO | Bogota | Fontibon
+CO,Bogota,Kennedy,Non Wealthy,High Priority,both,True,True,True,CO | Bogota | Kennedy
+CO,Bogota,Other,,,left_only,True,False,False,CO | Bogota | Other
+CO,Bogota,Salitre,Wealthy,High Priority,both,True,True,True,CO | Bogota | Salitre
+CO,Bogota,Siberia,Non Wealthy,Not Prioritized,both,True,True,True,CO | Bogota | Siberia
+CO,Bogota,Suba,Non Wealthy,High Priority,both,True,True,True,CO | Bogota | Suba
+CO,Bogota,Tunjuelito,Non Wealthy,Prioritized,both,True,True,True,CO | Bogota | Tunjuelito
+CO,Bogota,Usaquén,Wealthy,High Priority,both,True,True,True,CO | Bogota | Usaquén
+CO,Bogota,Usme,Non Wealthy,Not Prioritized,both,True,True,True,CO | Bogota | Usme
+CO,Bucaramanga,Cacique y Sur,Wealthy,Prioritized,both,True,True,True,CO | Bucaramanga | Cacique y Sur
+CO,Bucaramanga,Centro y Cabecera,Wealthy,High Priority,both,True,True,True,CO | Bucaramanga | Centro y Cabecera
+CO,Bucaramanga,Floridablanca,Wealthy,High Priority,both,True,True,True,CO | Bucaramanga | Floridablanca
+CO,Bucaramanga,Giron,Non Wealthy,Prioritized,both,True,True,True,CO | Bucaramanga | Giron
+CO,Bucaramanga,Norte,Non Wealthy,Prioritized,both,True,True,True,CO | Bucaramanga | Norte
+CO,Bucaramanga,Piedecuesta,Non Wealthy,Not Prioritized,both,True,True,True,CO | Bucaramanga | Piedecuesta
+CO,Bucaramanga,Villa Joseia,Non Wealthy,Not Prioritized,right_only,False,True,True,CO | Bucaramanga | Villa Joseia
+CO,Buga,Buga,Non Wealthy,Not Prioritized,both,True,True,True,CO | Buga | Buga
+CO,Cali,Alfaguara Jamundi,Wealthy,Prioritized,both,True,True,True,CO | Cali | Alfaguara Jamundi
+CO,Cali,Cali Centro oeste,Wealthy,High Priority,both,True,True,True,CO | Cali | Cali Centro oeste
+CO,Cali,Cali Norte,Non Wealthy,Prioritized,both,True,True,True,CO | Cali | Cali Norte
+CO,Cali,Cali sur,Wealthy,Not Prioritized,both,True,True,True,CO | Cali | Cali sur
+CO,Cali,Ingenio Limonar,Wealthy,Prioritized,both,True,True,True,CO | Cali | Ingenio Limonar
+CO,Cali,Lido Plametto,Non Wealthy,Prioritized,both,True,True,True,CO | Cali | Lido Plametto
+CO,Cali,Pance y ciudad jardin,Wealthy,Prioritized,both,True,True,True,CO | Cali | Pance y ciudad jardin
+CO,Cali,Puerta del Sol,Non Wealthy,Not Prioritized,both,True,True,True,CO | Cali | Puerta del Sol
+CO,Cali,Puerta del Sol 2,Non Wealthy,Not Prioritized,both,True,True,True,CO | Cali | Puerta del Sol 2
+CO,Cali,TERRON COLORADO,Non Wealthy,Not Prioritized,both,True,True,True,CO | Cali | TERRON COLORADO
+CO,Cali,Yumbo,Non Wealthy,Not Prioritized,both,True,True,True,CO | Cali | Yumbo
+CO,Cali,Zona unico oriente,Non Wealthy,High Priority,both,True,True,True,CO | Cali | Zona unico oriente
+CO,Cartagena,Bocagrande,Wealthy,Prioritized,both,True,True,True,CO | Cartagena | Bocagrande
+CO,Cartagena,Centro Historico,Wealthy,Prioritized,both,True,True,True,CO | Cartagena | Centro Historico
+CO,Cartagena,Horizonte Campanos,Non Wealthy,Not Prioritized,both,True,True,True,CO | Cartagena | Horizonte Campanos
+CO,Cartagena,La Castellana,Non Wealthy,Prioritized,both,True,True,True,CO | Cartagena | La Castellana
+CO,Cartagena,La siriaca,Wealthy,Prioritized,both,True,True,True,CO | Cartagena | La siriaca
+CO,Cartagena,Manga,Wealthy,Prioritized,both,True,True,True,CO | Cartagena | Manga
+CO,Cartagena,Marbella - Crespo,Wealthy,Prioritized,both,True,True,True,CO | Cartagena | Marbella - Crespo
+CO,Cartago,Cartago,Non Wealthy,Not Prioritized,both,True,True,True,CO | Cartago | Cartago
+CO,Chia,Cajicá,Wealthy,Prioritized,both,True,True,True,CO | Chia | Cajicá
+CO,Chia,Chia,Non Wealthy,Prioritized,both,True,True,True,CO | Chia | Chia
+CO,Chia,Cota,Wealthy,Prioritized,both,True,True,True,CO | Chia | Cota
+CO,Cucuta,Cúcuta All,Non Wealthy,High Priority,both,True,True,True,CO | Cucuta | Cúcuta All
+CO,Cucuta,Villa del Rosario,Non Wealthy,Not Prioritized,both,True,True,True,CO | Cucuta | Villa del Rosario
+CO,Duitama,Duitama,Non Wealthy,Not Prioritized,both,True,True,True,CO | Duitama | Duitama
+CO,El Retiro,Retiro,,,left_only,True,False,False,CO | El Retiro | Retiro
+CO,Facatativa,Facatativa,Non Wealthy,Not Prioritized,both,True,True,True,CO | Facatativa | Facatativa
+CO,Florencia,Florencia,Non Wealthy,Not Prioritized,both,True,True,True,CO | Florencia | Florencia
+CO,Fusagasuga,Fusagasuga,Non Wealthy,Not Prioritized,both,True,True,True,CO | Fusagasuga | Fusagasuga
+CO,Girardot,Girardot,Non Wealthy,Not Prioritized,both,True,True,True,CO | Girardot | Girardot
+CO,Ibague,Centro Ricaurte,Non Wealthy,Prioritized,both,True,True,True,CO | Ibague | Centro Ricaurte
+CO,Ibague,El Salado,Non Wealthy,Not Prioritized,both,True,True,True,CO | Ibague | El Salado
+CO,Ibague,Guabinal,Non Wealthy,Prioritized,both,True,True,True,CO | Ibague | Guabinal
+CO,Ibague,Jardin,Non Wealthy,Prioritized,both,True,True,True,CO | Ibague | Jardin
+CO,Ibague,Mirolindo,Non Wealthy,Prioritized,both,True,True,True,CO | Ibague | Mirolindo
+CO,Ipiales,Ipiales,,,left_only,True,False,False,CO | Ipiales | Ipiales
+CO,La Ceja,La Ceja,Non Wealthy,Not Prioritized,both,True,True,True,CO | La Ceja | La Ceja
+CO,Manizales,Zona La Enea,Wealthy,Prioritized,both,True,True,True,CO | Manizales | Zona La Enea
+CO,Manizales,Zona Villapilar,Non Wealthy,Prioritized,both,True,True,True,CO | Manizales | Zona Villapilar
+CO,Manizales,centro,Non Wealthy,Prioritized,both,True,True,True,CO | Manizales | centro
+CO,Medellin,Alto_de_las_palmas,Wealthy,Prioritized,both,True,True,True,CO | Medellin | Alto_de_las_palmas
+CO,Medellin,Caribe_centro,Non Wealthy,High Priority,both,True,True,True,CO | Medellin | Caribe_centro
+CO,Medellin,Envigado,Non Wealthy,High Priority,both,True,True,True,CO | Medellin | Envigado
+CO,Medellin,Itagui_y_la_estrella,Non Wealthy,High Priority,both,True,True,True,CO | Medellin | Itagui_y_la_estrella
+CO,Medellin,Laureles_belén,Non Wealthy,High Priority,both,True,True,True,CO | Medellin | Laureles_belén
+CO,Medellin,Manrique_central,Non Wealthy,Prioritized,both,True,True,True,CO | Medellin | Manrique_central
+CO,Medellin,Poblado_guayabal,Wealthy,Prioritized,both,True,True,True,CO | Medellin | Poblado_guayabal
+CO,Medellin,Sabaneta,Non Wealthy,Prioritized,both,True,True,True,CO | Medellin | Sabaneta
+CO,Monteria,Centro,Non Wealthy,Prioritized,both,True,True,True,CO | Monteria | Centro
+CO,Monteria,Norte,Wealthy,Prioritized,both,True,True,True,CO | Monteria | Norte
+CO,Mosquera/ Funza,Madrid,Non Wealthy,Not Prioritized,both,True,True,True,CO | Mosquera/ Funza | Madrid
+CO,Mosquera/ Funza,Mosquera - Funza,Non Wealthy,Not Prioritized,both,True,True,True,CO | Mosquera/ Funza | Mosquera - Funza
+CO,Neiva,Neiva Centro,Non Wealthy,Prioritized,both,True,True,True,CO | Neiva | Neiva Centro
+CO,Other,Other,,,left_only,True,False,False,CO | Other | Other
+CO,Palmira,Palmira occidente,Non Wealthy,Not Prioritized,both,True,True,True,CO | Palmira | Palmira occidente
+CO,Palmira,Palmira oriente,Non Wealthy,Not Prioritized,both,True,True,True,CO | Palmira | Palmira oriente
+CO,Pasto,OBONUCO,Non Wealthy,Not Prioritized,both,True,True,True,CO | Pasto | OBONUCO
+CO,Pasto,Pasto Pucalpa,Non Wealthy,Not Prioritized,both,True,True,True,CO | Pasto | Pasto Pucalpa
+CO,Pasto,Pasto Villas del norte,Wealthy,Prioritized,both,True,True,True,CO | Pasto | Pasto Villas del norte
+CO,Pereira,Cerritos,Wealthy,Prioritized,both,True,True,True,CO | Pereira | Cerritos
+CO,Pereira,Cuba,Non Wealthy,Prioritized,both,True,True,True,CO | Pereira | Cuba
+CO,Pereira,Los molinos,Non Wealthy,Prioritized,both,True,True,True,CO | Pereira | Los molinos
+CO,Pereira,Pinares Sur,Wealthy,Prioritized,both,True,True,True,CO | Pereira | Pinares Sur
+CO,Pereira,Pinares_Dosquebradas,Non Wealthy,Prioritized,both,True,True,True,CO | Pereira | Pinares_Dosquebradas
+CO,Pereira,SAMARIA_2_PEI,Non Wealthy,Not Prioritized,both,True,True,True,CO | Pereira | SAMARIA_2_PEI
+CO,Pereira,San Felipe,Non Wealthy,Not Prioritized,both,True,True,True,CO | Pereira | San Felipe
+CO,Pitalito,Pitalito,Non Wealthy,Not Prioritized,both,True,True,True,CO | Pitalito | Pitalito
+CO,Popayan,Popayan Centro,Non Wealthy,Prioritized,both,True,True,True,CO | Popayan | Popayan Centro
+CO,Popayan,Popayan Norte,Wealthy,Prioritized,both,True,True,True,CO | Popayan | Popayan Norte
+CO,Riohacha,Riohacha,Non Wealthy,Not Prioritized,both,True,True,True,CO | Riohacha | Riohacha
+CO,Rionegro,Llano_grande,Wealthy,Prioritized,both,True,True,True,CO | Rionegro | Llano_grande
+CO,Rionegro,Rio Negro,Non Wealthy,Prioritized,both,True,True,True,CO | Rionegro | Rio Negro
+CO,San Gil,San Gil,Non Wealthy,Not Prioritized,both,True,True,True,CO | San Gil | San Gil
+CO,Santa Marta,Centro,Non Wealthy,Prioritized,both,True,True,True,CO | Santa Marta | Centro
+CO,Santa Marta,Oriente,Non Wealthy,Not Prioritized,both,True,True,True,CO | Santa Marta | Oriente
+CO,Santa Marta,Rodadero,Wealthy,Prioritized,both,True,True,True,CO | Santa Marta | Rodadero
+CO,Santa Marta,Troncal,Non Wealthy,Prioritized,both,True,True,True,CO | Santa Marta | Troncal
+CO,Santa Marta,ZAZUE ESTE,Non Wealthy,Not Prioritized,both,True,True,True,CO | Santa Marta | ZAZUE ESTE
+CO,Santa Marta,Zazue,Non Wealthy,Prioritized,both,True,True,True,CO | Santa Marta | Zazue
+CO,Sincelejo,Sincelejo,Non Wealthy,Prioritized,both,True,True,True,CO | Sincelejo | Sincelejo
+CO,Soacha,Soacha,Non Wealthy,Not Prioritized,both,True,True,True,CO | Soacha | Soacha
+CO,Sogamoso,Sogamoso Norte,Non Wealthy,Not Prioritized,both,True,True,True,CO | Sogamoso | Sogamoso Norte
+CO,Sogamoso,Sogamoso Sur,Non Wealthy,Not Prioritized,both,True,True,True,CO | Sogamoso | Sogamoso Sur
+CO,Tulua,Tulua,Non Wealthy,Not Prioritized,both,True,True,True,CO | Tulua | Tulua
+CO,Tunja,Tunja,Non Wealthy,Not Prioritized,both,True,True,True,CO | Tunja | Tunja
+CO,Valledupar,El viajero,Non Wealthy,Prioritized,both,True,True,True,CO | Valledupar | El viajero
+CO,Valledupar,La elvira,Non Wealthy,Prioritized,both,True,True,True,CO | Valledupar | La elvira
+CO,Valledupar,San Jorge,Non Wealthy,Prioritized,both,True,True,True,CO | Valledupar | San Jorge
+CO,Villavicencio,Villavo Norte,Non Wealthy,Prioritized,both,True,True,True,CO | Villavicencio | Villavo Norte
+CO,Villavicencio,Villavo sur,Non Wealthy,Prioritized,both,True,True,True,CO | Villavicencio | Villavo sur
+CO,Yopal,Yopal,Non Wealthy,Not Prioritized,both,True,True,True,CO | Yopal | Yopal
+CO,Zipaquira,Zipaquira,Non Wealthy,Not Prioritized,both,True,True,True,CO | Zipaquira | Zipaquira
+CR,Alajuela,ALJ Alajuela Centro,Non Wealthy,Not Prioritized,both,True,True,True,CR | Alajuela | ALJ Alajuela Centro
+CR,Alajuela,ALJ Alajuela Centro-desamparados,Non Wealthy,Not Prioritized,both,True,True,True,CR | Alajuela | ALJ Alajuela Centro-desamparados
+CR,Alajuela,ALJ Ciruelas,Non Wealthy,Not Prioritized,both,True,True,True,CR | Alajuela | ALJ Ciruelas
+CR,Alajuela,ALJ Tambor,,,left_only,True,False,False,CR | Alajuela | ALJ Tambor
+CR,Alajuela,ALJ_Pavas_Ote,,,left_only,True,False,False,CR | Alajuela | ALJ_Pavas_Ote
+CR,Alajuela,ALJ_Pavas_Pte,,,left_only,True,False,False,CR | Alajuela | ALJ_Pavas_Pte
+CR,Alajuela,ALJ_San_Jose,Non Wealthy,Not Prioritized,both,True,True,True,CR | Alajuela | ALJ_San_Jose
+CR,Alajuela,ALJ_Urbanizacion_La_Paz,,,left_only,True,False,False,CR | Alajuela | ALJ_Urbanizacion_La_Paz
+CR,Cartago,Cartago_Oriental,Non Wealthy,Not Prioritized,both,True,True,True,CR | Cartago | Cartago_Oriental
+CR,Cartago,Paraiso MZ,,,left_only,True,False,False,CR | Cartago | Paraiso MZ
+CR,Cartago,Quebradilla MZ,,,left_only,True,False,False,CR | Cartago | Quebradilla MZ
+CR,Cartago,Quircot,,,left_only,True,False,False,CR | Cartago | Quircot
+CR,Cartago,San Isidro MZ,,,left_only,True,False,False,CR | Cartago | San Isidro MZ
+CR,San Jose,Escazú,Non Wealthy,Not Prioritized,both,True,True,True,CR | San Jose | Escazú
+CR,San Jose,Guadalupe_Sabanilla,Non Wealthy,Not Prioritized,both,True,True,True,CR | San Jose | Guadalupe_Sabanilla
+CR,San Jose,Heredia,Non Wealthy,Not Prioritized,both,True,True,True,CR | San Jose | Heredia
+CR,San Jose,San_Jose_Centro,Non Wealthy,Not Prioritized,both,True,True,True,CR | San Jose | San_Jose_Centro
+CR,San Jose,San_Pedro_Curri_3R,Non Wealthy,Not Prioritized,both,True,True,True,CR | San Jose | San_Pedro_Curri_3R
+CR,San Jose,Santa Ana,Non Wealthy,Not Prioritized,both,True,True,True,CR | San Jose | Santa Ana
+CR,San Jose,Santa Barbara,Non Wealthy,Not Prioritized,both,True,True,True,CR | San Jose | Santa Barbara
+CR,San Jose,Urbanizacion La Paz,Non Wealthy,Not Prioritized,both,True,True,True,CR | San Jose | Urbanizacion La Paz
+EC,Ambato,Centro de Ambato,Non Wealthy,Not Prioritized,both,True,True,True,EC | Ambato | Centro de Ambato
+EC,Ambato,Floresta,Non Wealthy,Not Prioritized,both,True,True,True,EC | Ambato | Floresta
+EC,Ambato,Miraflores,Non Wealthy,Not Prioritized,both,True,True,True,EC | Ambato | Miraflores
+EC,Cuenca,Batan,Non Wealthy,Prioritized,both,True,True,True,EC | Cuenca | Batan
+EC,Cuenca,Centro de cuenca,Non Wealthy,Prioritized,both,True,True,True,EC | Cuenca | Centro de cuenca
+EC,Cuenca,Chaullabamba,Non Wealthy,Prioritized,both,True,True,True,EC | Cuenca | Chaullabamba
+EC,Cuenca,El Vecino,Non Wealthy,Prioritized,both,True,True,True,EC | Cuenca | El Vecino
+EC,Cuenca,Monay,Non Wealthy,Prioritized,both,True,True,True,EC | Cuenca | Monay
+EC,Guayaquil,Alborada,Non Wealthy,High Priority,both,True,True,True,EC | Guayaquil | Alborada
+EC,Guayaquil,Atarazana,Non Wealthy,Prioritized,both,True,True,True,EC | Guayaquil | Atarazana
+EC,Guayaquil,Buijo,Non Wealthy,Prioritized,both,True,True,True,EC | Guayaquil | Buijo
+EC,Guayaquil,Casa Laguna,Non Wealthy,Prioritized,both,True,True,True,EC | Guayaquil | Casa Laguna
+EC,Guayaquil,Ceibos,Wealthy,Prioritized,both,True,True,True,EC | Guayaquil | Ceibos
+EC,Guayaquil,Ciudad Celeste,Wealthy,Prioritized,both,True,True,True,EC | Guayaquil | Ciudad Celeste
+EC,Guayaquil,Duran,Non Wealthy,Not Prioritized,both,True,True,True,EC | Guayaquil | Duran
+EC,Guayaquil,El Dorado,Wealthy,Prioritized,both,True,True,True,EC | Guayaquil | El Dorado
+EC,Guayaquil,La Rioja,,,left_only,True,False,False,EC | Guayaquil | La Rioja
+EC,Guayaquil,Los Almendros,Non Wealthy,Prioritized,both,True,True,True,EC | Guayaquil | Los Almendros
+EC,Guayaquil,Mapasingue,Non Wealthy,Not Prioritized,both,True,True,True,EC | Guayaquil | Mapasingue
+EC,Guayaquil,Matices,Non Wealthy,Prioritized,both,True,True,True,EC | Guayaquil | Matices
+EC,Guayaquil,Metropolis,Non Wealthy,Prioritized,both,True,True,True,EC | Guayaquil | Metropolis
+EC,Guayaquil,Naval Sur,Non Wealthy,Prioritized,both,True,True,True,EC | Guayaquil | Naval Sur
+EC,Guayaquil,Orquideas,Non Wealthy,Prioritized,both,True,True,True,EC | Guayaquil | Orquideas
+EC,Guayaquil,Portete,Non Wealthy,Not Prioritized,both,True,True,True,EC | Guayaquil | Portete
+EC,Guayaquil,Prosperina,Non Wealthy,Not Prioritized,both,True,True,True,EC | Guayaquil | Prosperina
+EC,Guayaquil,Samborondon,Wealthy,Prioritized,both,True,True,True,EC | Guayaquil | Samborondon
+EC,Guayaquil,Sauces,Non Wealthy,Prioritized,both,True,True,True,EC | Guayaquil | Sauces
+EC,Guayaquil,Urdesa,Non Wealthy,High Priority,both,True,True,True,EC | Guayaquil | Urdesa
+EC,Guayaquil,Valle Alto,Non Wealthy,Not Prioritized,both,True,True,True,EC | Guayaquil | Valle Alto
+EC,Guayaquil,Via a Daule,Non Wealthy,Not Prioritized,both,True,True,True,EC | Guayaquil | Via a Daule
+EC,Guayaquil,Via la Costa Oeste,Wealthy,Prioritized,both,True,True,True,EC | Guayaquil | Via la Costa Oeste
+EC,Guayaquil,Via la costa Este,Wealthy,Prioritized,both,True,True,True,EC | Guayaquil | Via la costa Este
+EC,Guayaquil,Villa Club,Non Wealthy,Prioritized,both,True,True,True,EC | Guayaquil | Villa Club
+EC,Guayaquil,Villa del Rey,Non Wealthy,Prioritized,both,True,True,True,EC | Guayaquil | Villa del Rey
+EC,Machala,Jambeli,Non Wealthy,Not Prioritized,both,True,True,True,EC | Machala | Jambeli
+EC,Machala,La cuatro mil,Non Wealthy,Not Prioritized,both,True,True,True,EC | Machala | La cuatro mil
+EC,Machala,Las Palmeras,Non Wealthy,Not Prioritized,both,True,True,True,EC | Machala | Las Palmeras
+EC,Machala,Raito de luz,Non Wealthy,Not Prioritized,both,True,True,True,EC | Machala | Raito de luz
+EC,Manta,Centro de Manta,Non Wealthy,Not Prioritized,both,True,True,True,EC | Manta | Centro de Manta
+EC,Manta,Jesus de Nazaret,Non Wealthy,Not Prioritized,both,True,True,True,EC | Manta | Jesus de Nazaret
+EC,Manta,Manta Beach,Non Wealthy,Not Prioritized,both,True,True,True,EC | Manta | Manta Beach
+EC,Other,Other,,,left_only,True,False,False,EC | Other | Other
+EC,Portoviejo,Portoviejo,Non Wealthy,Not Prioritized,both,True,True,True,EC | Portoviejo | Portoviejo
+EC,Quito,Aeropuerto,,,left_only,True,False,False,EC | Quito | Aeropuerto
+EC,Quito,Antiguo Aeropuerto,Non Wealthy,Prioritized,both,True,True,True,EC | Quito | Antiguo Aeropuerto
+EC,Quito,Argelia Alta,Non Wealthy,Not Prioritized,both,True,True,True,EC | Quito | Argelia Alta
+EC,Quito,Calderon,Non Wealthy,Prioritized,both,True,True,True,EC | Quito | Calderon
+EC,Quito,Carcelen,Non Wealthy,Prioritized,both,True,True,True,EC | Quito | Carcelen
+EC,Quito,Carcelen Industrial,Non Wealthy,Not Prioritized,both,True,True,True,EC | Quito | Carcelen Industrial
+EC,Quito,Carolina,Wealthy,Prioritized,both,True,True,True,EC | Quito | Carolina
+EC,Quito,Caupicho,Non Wealthy,Not Prioritized,both,True,True,True,EC | Quito | Caupicho
+EC,Quito,Centro de Quito,Non Wealthy,High Priority,both,True,True,True,EC | Quito | Centro de Quito
+EC,Quito,Condado,Non Wealthy,Prioritized,both,True,True,True,EC | Quito | Condado
+EC,Quito,Cumbaya,Wealthy,Prioritized,both,True,True,True,EC | Quito | Cumbaya
+EC,Quito,Eden del Valle,Non Wealthy,Not Prioritized,both,True,True,True,EC | Quito | Eden del Valle
+EC,Quito,El Inca,Non Wealthy,Prioritized,both,True,True,True,EC | Quito | El Inca
+EC,Quito,Forestal,Non Wealthy,Not Prioritized,both,True,True,True,EC | Quito | Forestal
+EC,Quito,Iñaquito Alto,Wealthy,Prioritized,both,True,True,True,EC | Quito | Iñaquito Alto
+EC,Quito,La Morita II,Non Wealthy,Prioritized,both,True,True,True,EC | Quito | La Morita II
+EC,Quito,Llano Grande,Non Wealthy,Prioritized,both,True,True,True,EC | Quito | Llano Grande
+EC,Quito,Mitad del Mundo,Non Wealthy,Prioritized,both,True,True,True,EC | Quito | Mitad del Mundo
+EC,Quito,Monteserrin,Non Wealthy,Prioritized,both,True,True,True,EC | Quito | Monteserrin
+EC,Quito,Nayon,Wealthy,Prioritized,both,True,True,True,EC | Quito | Nayon
+EC,Quito,Pifo,Wealthy,Prioritized,both,True,True,True,EC | Quito | Pifo
+EC,Quito,Pisuli,Non Wealthy,Not Prioritized,both,True,True,True,EC | Quito | Pisuli
+EC,Quito,Pusuqui,Non Wealthy,Not Prioritized,both,True,True,True,EC | Quito | Pusuqui
+EC,Quito,San Martin de Porras,Non Wealthy,Not Prioritized,both,True,True,True,EC | Quito | San Martin de Porras
+EC,Quito,Sur - este,Non Wealthy,Not Prioritized,both,True,True,True,EC | Quito | Sur - este
+EC,Quito,Sur de Quito,Non Wealthy,High Priority,both,True,True,True,EC | Quito | Sur de Quito
+EC,Quito,Valle,Non Wealthy,Prioritized,both,True,True,True,EC | Quito | Valle
+EC,Quito,Valle de los Chillos,Non Wealthy,High Priority,both,True,True,True,EC | Quito | Valle de los Chillos
+EC,Quito,Vicentina- Floresta,Non Wealthy,Prioritized,both,True,True,True,EC | Quito | Vicentina- Floresta
+EC,Santa Elena / Salinas / Libertad,Salinas,Non Wealthy,Not Prioritized,both,True,True,True,EC | Santa Elena / Salinas / Libertad | Salinas
+EC,Santo Domingo,Bomboli,Non Wealthy,Not Prioritized,both,True,True,True,EC | Santo Domingo | Bomboli
+EC,Santo Domingo,Centenario,Non Wealthy,Not Prioritized,both,True,True,True,EC | Santo Domingo | Centenario
+MX,Acapulco,ACA Las Playas,Non Wealthy,Prioritized,both,True,True,True,MX | Acapulco | ACA Las Playas
+MX,Acapulco,ACA la costera,Non Wealthy,High Priority,both,True,True,True,MX | Acapulco | ACA la costera
+MX,Acapulco,ACA las brisas,Non Wealthy,Prioritized,both,True,True,True,MX | Acapulco | ACA las brisas
+MX,Acuña,ACU Centro,Non Wealthy,Not Prioritized,both,True,True,True,MX | Acuña | ACU Centro
+MX,Acuña,ACU Macroplaza,Non Wealthy,Not Prioritized,both,True,True,True,MX | Acuña | ACU Macroplaza
+MX,Aguascalientes,AGS_Canteras,Wealthy,Prioritized,both,True,True,True,MX | Aguascalientes | AGS_Canteras
+MX,Aguascalientes,AGS_Centro,Non Wealthy,Prioritized,both,True,True,True,MX | Aguascalientes | AGS_Centro
+MX,Aguascalientes,AGS_Industrial Sur,Non Wealthy,Prioritized,both,True,True,True,MX | Aguascalientes | AGS_Industrial Sur
+MX,Aguascalientes,AGS_Jesus Maria,Non Wealthy,Prioritized,both,True,True,True,MX | Aguascalientes | AGS_Jesus Maria
+MX,Aguascalientes,AGS_Pocitos,Wealthy,Prioritized,both,True,True,True,MX | Aguascalientes | AGS_Pocitos
+MX,Aguascalientes,AGS_Trojes,Wealthy,Prioritized,both,True,True,True,MX | Aguascalientes | AGS_Trojes
+MX,Atlacomulco,ATL Atlacomulco,Non Wealthy,Not Prioritized,both,True,True,True,MX | Atlacomulco | ATL Atlacomulco
+MX,Atlacomulco,ATL San Lorenzo,Non Wealthy,Not Prioritized,both,True,True,True,MX | Atlacomulco | ATL San Lorenzo
+MX,Atlixco,ATL Centro,Non Wealthy,Not Prioritized,both,True,True,True,MX | Atlixco | ATL Centro
+MX,Atlixco,ATL La Joya,Wealthy,Not Prioritized,both,True,True,True,MX | Atlixco | ATL La Joya
+MX,Atlixco,ATL Valle Sur,Non Wealthy,Not Prioritized,both,True,True,True,MX | Atlixco | ATL Valle Sur
+MX,Cadereyta De Jimenez,CAD DOCE DE OCTUBRE,Non Wealthy,Not Prioritized,both,True,True,True,MX | Cadereyta De Jimenez | CAD DOCE DE OCTUBRE
+MX,Cadereyta De Jimenez,CAD EL MILAGRO,Non Wealthy,Not Prioritized,both,True,True,True,MX | Cadereyta De Jimenez | CAD EL MILAGRO
+MX,Cadereyta De Jimenez,CENTRO CAD,Non Wealthy,Not Prioritized,both,True,True,True,MX | Cadereyta De Jimenez | CENTRO CAD
+MX,Cadereyta De Jimenez,Refineria_Cad,Non Wealthy,Not Prioritized,both,True,True,True,MX | Cadereyta De Jimenez | Refineria_Cad
+MX,Campeche,CAMP Aeropuerto,Non Wealthy,Prioritized,both,True,True,True,MX | Campeche | CAMP Aeropuerto
+MX,Campeche,CAMP Centro,Wealthy,Prioritized,both,True,True,True,MX | Campeche | CAMP Centro
+MX,Campeche,CAMP Fidel Velazquez,Non Wealthy,Prioritized,both,True,True,True,MX | Campeche | CAMP Fidel Velazquez
+MX,Cancun,Cun Alfredo bonfil,Wealthy,Prioritized,both,True,True,True,MX | Cancun | Cun Alfredo bonfil
+MX,Cancun,Cun Centro,Wealthy,High Priority,both,True,True,True,MX | Cancun | Cun Centro
+MX,Cancun,Cun_Hacienda-Valle Verde,Non Wealthy,Prioritized,both,True,True,True,MX | Cancun | Cun_Hacienda-Valle Verde
+MX,Cancun,Cun_Los Héroes-Puerto,Non Wealthy,Prioritized,both,True,True,True,MX | Cancun | Cun_Los Héroes-Puerto
+MX,Cancun,Cun_Pedregal,Non Wealthy,Prioritized,both,True,True,True,MX | Cancun | Cun_Pedregal
+MX,Cancun,cunZona hotelera,,,left_only,True,False,False,MX | Cancun | cunZona hotelera
+MX,Cd. Victoria,CdVictoria_centro_Aguayo_Santander,Non Wealthy,Prioritized,both,True,True,True,MX | Cd. Victoria | CdVictoria_centro_Aguayo_Santander
+MX,Celaya,Celaya,Non Wealthy,Prioritized,both,True,True,True,MX | Celaya | Celaya
+MX,Chetumal,Chetumal,Non Wealthy,Not Prioritized,both,True,True,True,MX | Chetumal | Chetumal
+MX,Chihuahua,CH_Centro,Non Wealthy,High Priority,both,True,True,True,MX | Chihuahua | CH_Centro
+MX,Chihuahua,CH_Periferico,Wealthy,Prioritized,both,True,True,True,MX | Chihuahua | CH_Periferico
+MX,Chihuahua,CH_TECNOLOGICO,Non Wealthy,Prioritized,both,True,True,True,MX | Chihuahua | CH_TECNOLOGICO
+MX,Chihuahua,Other,,,left_only,True,False,False,MX | Chihuahua | Other
+MX,Chilpancingo De Los Bravo,Chilpancingo Norte,Non Wealthy,Prioritized,both,True,True,True,MX | Chilpancingo De Los Bravo | Chilpancingo Norte
+MX,Chilpancingo De Los Bravo,Chilpancingo Sur,Non Wealthy,Prioritized,both,True,True,True,MX | Chilpancingo De Los Bravo | Chilpancingo Sur
+MX,Ciudad De Mexico,Aragón-Ecatepec,Non Wealthy,High Priority,both,True,True,True,MX | Ciudad De Mexico | Aragón-Ecatepec
+MX,Ciudad De Mexico,Bosques,Wealthy,High Priority,both,True,True,True,MX | Ciudad De Mexico | Bosques
+MX,Ciudad De Mexico,CDMX_Agricola_Benito_Juarez,Non Wealthy,High Priority,both,True,True,True,MX | Ciudad De Mexico | CDMX_Agricola_Benito_Juarez
+MX,Ciudad De Mexico,CDMX_Cuautitlan_Melchor_Ocampo,Non Wealthy,Prioritized,both,True,True,True,MX | Ciudad De Mexico | CDMX_Cuautitlan_Melchor_Ocampo
+MX,Ciudad De Mexico,CDMX_Cuautitlán_Izcalli_Centro,Non Wealthy,Prioritized,both,True,True,True,MX | Ciudad De Mexico | CDMX_Cuautitlán_Izcalli_Centro
+MX,Ciudad De Mexico,CDMX_GAM,Non Wealthy,High Priority,both,True,True,True,MX | Ciudad De Mexico | CDMX_GAM
+MX,Ciudad De Mexico,CDMX_coapa_iztapalapa,Non Wealthy,High Priority,both,True,True,True,MX | Ciudad De Mexico | CDMX_coapa_iztapalapa
+MX,Ciudad De Mexico,Centro-Histórico,Non Wealthy,Prioritized,both,True,True,True,MX | Ciudad De Mexico | Centro-Histórico
+MX,Ciudad De Mexico,Coacalco,Non Wealthy,High Priority,both,True,True,True,MX | Ciudad De Mexico | Coacalco
+MX,Ciudad De Mexico,Coyoacan-Pedregal,Wealthy,High Priority,both,True,True,True,MX | Ciudad De Mexico | Coyoacan-Pedregal
+MX,Ciudad De Mexico,Del Valle-Narvarte,Wealthy,Prioritized,both,True,True,True,MX | Ciudad De Mexico | Del Valle-Narvarte
+MX,Ciudad De Mexico,Interlomas,Wealthy,Prioritized,both,True,True,True,MX | Ciudad De Mexico | Interlomas
+MX,Ciudad De Mexico,Las Americas,Non Wealthy,Prioritized,both,True,True,True,MX | Ciudad De Mexico | Las Americas
+MX,Ciudad De Mexico,Roma-Polanco,Wealthy,Prioritized,both,True,True,True,MX | Ciudad De Mexico | Roma-Polanco
+MX,Ciudad De Mexico,Santafe,Wealthy,Prioritized,both,True,True,True,MX | Ciudad De Mexico | Santafe
+MX,Ciudad De Mexico,Satélite-Naucalpan,Non Wealthy,High Priority,both,True,True,True,MX | Ciudad De Mexico | Satélite-Naucalpan
+MX,Ciudad De Mexico,Tlalnepantla,Non Wealthy,High Priority,both,True,True,True,MX | Ciudad De Mexico | Tlalnepantla
+MX,Ciudad Del Carmen,Cd del carmen,Non Wealthy,Prioritized,both,True,True,True,MX | Ciudad Del Carmen | Cd del carmen
+MX,Ciudad Guzman,CDG Centro,Non Wealthy,Not Prioritized,both,True,True,True,MX | Ciudad Guzman | CDG Centro
+MX,Ciudad Guzman,CDG La Hacienda,Non Wealthy,Not Prioritized,both,True,True,True,MX | Ciudad Guzman | CDG La Hacienda
+MX,Ciudad Juarez,JRZ_Centro,Non Wealthy,High Priority,both,True,True,True,MX | Ciudad Juarez | JRZ_Centro
+MX,Ciudad Juarez,JRZ_SanLorenzo,Wealthy,Prioritized,both,True,True,True,MX | Ciudad Juarez | JRZ_SanLorenzo
+MX,Ciudad Juarez,JRZ_Torres,Non Wealthy,Prioritized,both,True,True,True,MX | Ciudad Juarez | JRZ_Torres
+MX,Ciudad Juarez,Other,,,left_only,True,False,False,MX | Ciudad Juarez | Other
+MX,Ciudad Mante,CiudadManteOps1,Non Wealthy,Not Prioritized,both,True,True,True,MX | Ciudad Mante | CiudadManteOps1
+MX,Ciudad Obregon,COB_OBREGON,Non Wealthy,Prioritized,both,True,True,True,MX | Ciudad Obregon | COB_OBREGON
+MX,Ciudad Valles,VALL Centro,Non Wealthy,Not Prioritized,both,True,True,True,MX | Ciudad Valles | VALL Centro
+MX,Ciudad Valles,VALL EMILIANO ZAPATA,Non Wealthy,Not Prioritized,both,True,True,True,MX | Ciudad Valles | VALL EMILIANO ZAPATA
+MX,Ciudad Valles,VALL Sur,Non Wealthy,Not Prioritized,both,True,True,True,MX | Ciudad Valles | VALL Sur
+MX,Ciudad Valles,VALL Valles Norte,Non Wealthy,Not Prioritized,both,True,True,True,MX | Ciudad Valles | VALL Valles Norte
+MX,Coatzacoalcos,CTZ Allende,Non Wealthy,Not Prioritized,both,True,True,True,MX | Coatzacoalcos | CTZ Allende
+MX,Coatzacoalcos,Coatzacoalcos,Non Wealthy,Not Prioritized,both,True,True,True,MX | Coatzacoalcos | Coatzacoalcos
+MX,Colima,Col_Col,Non Wealthy,High Priority,both,True,True,True,MX | Colima | Col_Col
+MX,Comitan De Dominguez,CMD Centro,Non Wealthy,Not Prioritized,both,True,True,True,MX | Comitan De Dominguez | CMD Centro
+MX,Comitan De Dominguez,CMD Las Flores,Non Wealthy,Not Prioritized,both,True,True,True,MX | Comitan De Dominguez | CMD Las Flores
+MX,Cordoba,Cordoba,Non Wealthy,Not Prioritized,both,True,True,True,MX | Cordoba | Cordoba
+MX,Cozumel,CZM Cozumel,Non Wealthy,Prioritized,both,True,True,True,MX | Cozumel | CZM Cozumel
+MX,Cuauhtemoc,CMO Los Pinos,,,left_only,True,False,False,MX | Cuauhtemoc | CMO Los Pinos
+MX,Cuauhtemoc,CMO Zona Centro,Non Wealthy,Not Prioritized,both,True,True,True,MX | Cuauhtemoc | CMO Zona Centro
+MX,Cuautla,Cuautla,Non Wealthy,Not Prioritized,both,True,True,True,MX | Cuautla | Cuautla
+MX,Cuernavaca,CVA-Centro,Non Wealthy,Prioritized,both,True,True,True,MX | Cuernavaca | CVA-Centro
+MX,Cuernavaca,CVA-Norte,Wealthy,Prioritized,both,True,True,True,MX | Cuernavaca | CVA-Norte
+MX,Cuernavaca,CVA-Temixco,Non Wealthy,Prioritized,both,True,True,True,MX | Cuernavaca | CVA-Temixco
+MX,Culiacan,21_de_Marzo,Non Wealthy,Prioritized,both,True,True,True,MX | Culiacan | 21_de_Marzo
+MX,Culiacan,Barrancos_Primavera,Wealthy,High Priority,both,True,True,True,MX | Culiacan | Barrancos_Primavera
+MX,Culiacan,Centro,Wealthy,Prioritized,both,True,True,True,MX | Culiacan | Centro
+MX,Culiacan,Valle_Alto,Wealthy,Prioritized,both,True,True,True,MX | Culiacan | Valle_Alto
+MX,Culiacan,Villa_Universidad,Non Wealthy,Prioritized,both,True,True,True,MX | Culiacan | Villa_Universidad
+MX,Delicias,Delicias,Non Wealthy,Not Prioritized,both,True,True,True,MX | Delicias | Delicias
+MX,Dolores Hidalgo,DLH Dolores Hidalgo,Non Wealthy,Not Prioritized,both,True,True,True,MX | Dolores Hidalgo | DLH Dolores Hidalgo
+MX,Durango,Dgo_centro,Wealthy,Prioritized,both,True,True,True,MX | Durango | Dgo_centro
+MX,Durango,Dgo_el_refugio,Non Wealthy,Prioritized,both,True,True,True,MX | Durango | Dgo_el_refugio
+MX,Durango,Dgo_fidel_velazquez,Non Wealthy,Prioritized,both,True,True,True,MX | Durango | Dgo_fidel_velazquez
+MX,Durango,Dgo_los_viñedos,Non Wealthy,Prioritized,both,True,True,True,MX | Durango | Dgo_los_viñedos
+MX,Ensenada,ENS_Ensenada_1,Non Wealthy,Prioritized,both,True,True,True,MX | Ensenada | ENS_Ensenada_1
+MX,Ensenada,ENS_Ensenada_2,Non Wealthy,Prioritized,both,True,True,True,MX | Ensenada | ENS_Ensenada_2
+MX,Fresnillo,FRS Centro,Non Wealthy,Not Prioritized,both,True,True,True,MX | Fresnillo | FRS Centro
+MX,Fresnillo,FRS Colosio,Non Wealthy,Not Prioritized,both,True,True,True,MX | Fresnillo | FRS Colosio
+MX,Garcia,GAR Los nogales,Non Wealthy,Not Prioritized,both,True,True,True,MX | Garcia | GAR Los nogales
+MX,Guadalajara,La estancia,Wealthy,Prioritized,both,True,True,True,MX | Guadalajara | La estancia
+MX,Guadalajara,La tijera,Non Wealthy,Prioritized,both,True,True,True,MX | Guadalajara | La tijera
+MX,Guadalajara,Las Pintas-Aeropuerto,Non Wealthy,High Priority,both,True,True,True,MX | Guadalajara | Las Pintas-Aeropuerto
+MX,Guadalajara,Oblatos,Non Wealthy,Prioritized,both,True,True,True,MX | Guadalajara | Oblatos
+MX,Guadalajara,Tlaquepaque,Non Wealthy,High Priority,both,True,True,True,MX | Guadalajara | Tlaquepaque
+MX,Guadalajara,Tonalá,Non Wealthy,High Priority,both,True,True,True,MX | Guadalajara | Tonalá
+MX,Guadalajara,Valle Real,Wealthy,High Priority,both,True,True,True,MX | Guadalajara | Valle Real
+MX,Guadalajara,Zapopan,Wealthy,Prioritized,both,True,True,True,MX | Guadalajara | Zapopan
+MX,Guadalajara Eventos,Astro Arenas,,,left_only,True,False,False,MX | Guadalajara Eventos | Astro Arenas
+MX,Guanajuato,GUA_NORTE,Non Wealthy,Not Prioritized,both,True,True,True,MX | Guanajuato | GUA_NORTE
+MX,Guanajuato,GUA_SUR,Non Wealthy,Not Prioritized,both,True,True,True,MX | Guanajuato | GUA_SUR
+MX,Guasave,GSV Guasave,Non Wealthy,Not Prioritized,both,True,True,True,MX | Guasave | GSV Guasave
+MX,Guaymas,Guaymas,Non Wealthy,Not Prioritized,both,True,True,True,MX | Guaymas | Guaymas
+MX,Hermosillo,Hmo_Centro,Wealthy,High Priority,both,True,True,True,MX | Hermosillo | Hmo_Centro
+MX,Hermosillo,Hmo_Poniente,Wealthy,High Priority,both,True,True,True,MX | Hermosillo | Hmo_Poniente
+MX,Hermosillo,Hmo_Progreso,Wealthy,Prioritized,both,True,True,True,MX | Hermosillo | Hmo_Progreso
+MX,Hermosillo,Hmo_Sur,Non Wealthy,Prioritized,both,True,True,True,MX | Hermosillo | Hmo_Sur
+MX,Heroica Cardenas,HCR Centro,,,left_only,True,False,False,MX | Heroica Cardenas | HCR Centro
+MX,Heroica Cardenas,HCR Norte,,,left_only,True,False,False,MX | Heroica Cardenas | HCR Norte
+MX,Hidalgo De Parral,HDP Centro,,,left_only,True,False,False,MX | Hidalgo De Parral | HDP Centro
+MX,Iguala De La Independencia,IgualaOps1,Non Wealthy,Not Prioritized,both,True,True,True,MX | Iguala De La Independencia | IgualaOps1
+MX,Irapuato,Irapuato,Non Wealthy,Prioritized,both,True,True,True,MX | Irapuato | Irapuato
+MX,La Paz,LA PAZ,Non Wealthy,Prioritized,both,True,True,True,MX | La Paz | LA PAZ
+MX,La Piedad,LPD Centro,Non Wealthy,Not Prioritized,both,True,True,True,MX | La Piedad | LPD Centro
+MX,Lagos De Moreno,LDM Centro,,,left_only,True,False,False,MX | Lagos De Moreno | LDM Centro
+MX,Lagos De Moreno,LDM Granadillas,,,left_only,True,False,False,MX | Lagos De Moreno | LDM Granadillas
+MX,Lagos De Moreno,LDM Torrecillas,,,left_only,True,False,False,MX | Lagos De Moreno | LDM Torrecillas
+MX,Lazaro Cardenas,LCS Centro,Non Wealthy,Not Prioritized,both,True,True,True,MX | Lazaro Cardenas | LCS Centro
+MX,Lazaro Cardenas,LCS La Orilla,Non Wealthy,Not Prioritized,both,True,True,True,MX | Lazaro Cardenas | LCS La Orilla
+MX,Lazaro Cardenas,LCS Playa Erendira,,,left_only,True,False,False,MX | Lazaro Cardenas | LCS Playa Erendira
+MX,Lazaro Cardenas,LCS Puerto,Non Wealthy,Not Prioritized,both,True,True,True,MX | Lazaro Cardenas | LCS Puerto
+MX,Leon,LEO_Campestre,Wealthy,Prioritized,both,True,True,True,MX | Leon | LEO_Campestre
+MX,Leon,LEO_Centro,Wealthy,Prioritized,both,True,True,True,MX | Leon | LEO_Centro
+MX,Leon,LEO_Industrial,Non Wealthy,Prioritized,both,True,True,True,MX | Leon | LEO_Industrial
+MX,Leon,LEO_Las Joyas-Plan,Non Wealthy,Prioritized,both,True,True,True,MX | Leon | LEO_Las Joyas-Plan
+MX,Leon,LEO_Libramiento,Wealthy,Prioritized,both,True,True,True,MX | Leon | LEO_Libramiento
+MX,Leon,LEO_Sur,Non Wealthy,Prioritized,both,True,True,True,MX | Leon | LEO_Sur
+MX,Los Cabos,LCS_El_Tezal,Non Wealthy,Not Prioritized,both,True,True,True,MX | Los Cabos | LCS_El_Tezal
+MX,Los Cabos,LCS_Los_cabos,Wealthy,Not Prioritized,both,True,True,True,MX | Los Cabos | LCS_Los_cabos
+MX,Los Mochis,Moch_1,Non Wealthy,Prioritized,both,True,True,True,MX | Los Mochis | Moch_1
+MX,Manzanillo,MAN_Playa_Azul,Non Wealthy,Prioritized,both,True,True,True,MX | Manzanillo | MAN_Playa_Azul
+MX,Manzanillo,MNZ Santiago Centro,Non Wealthy,Prioritized,both,True,True,True,MX | Manzanillo | MNZ Santiago Centro
+MX,Matamoros,MAT Treviño,Non Wealthy,Prioritized,both,True,True,True,MX | Matamoros | MAT Treviño
+MX,Matamoros,MAT Victoria,Non Wealthy,Prioritized,both,True,True,True,MX | Matamoros | MAT Victoria
+MX,Matamoros,Mat_zona_centro,Wealthy,Prioritized,both,True,True,True,MX | Matamoros | Mat_zona_centro
+MX,Mazatlan,Maz_1,Non Wealthy,Prioritized,both,True,True,True,MX | Mazatlan | Maz_1
+MX,Mazatlan,Maz_2,Non Wealthy,Prioritized,both,True,True,True,MX | Mazatlan | Maz_2
+MX,Merida,MID_AMERICAS TEMOZON,Wealthy,Prioritized,both,True,True,True,MX | Merida | MID_AMERICAS TEMOZON
+MX,Merida,MID_CAUCEL PONIENTE,Non Wealthy,Prioritized,both,True,True,True,MX | Merida | MID_CAUCEL PONIENTE
+MX,Merida,MID_CENTRO,Non Wealthy,Prioritized,both,True,True,True,MX | Merida | MID_CENTRO
+MX,Merida,MID_CHOLUL,Non Wealthy,High Priority,both,True,True,True,MX | Merida | MID_CHOLUL
+MX,Merida,MID_FRANCISCO DE MONTEJO,Non Wealthy,Prioritized,both,True,True,True,MX | Merida | MID_FRANCISCO DE MONTEJO
+MX,Merida,MID_KANANSIN,Non Wealthy,High Priority,both,True,True,True,MX | Merida | MID_KANANSIN
+MX,Merida,MID_MX NORTE,Wealthy,Prioritized,both,True,True,True,MX | Merida | MID_MX NORTE
+MX,Mexicali,MXL_Centro_Norte,Wealthy,Prioritized,both,True,True,True,MX | Mexicali | MXL_Centro_Norte
+MX,Mexicali,MXL_Los Portales,Non Wealthy,Prioritized,both,True,True,True,MX | Mexicali | MXL_Los Portales
+MX,Mexicali,MXL_NuevoMexicali,Non Wealthy,Prioritized,both,True,True,True,MX | Mexicali | MXL_NuevoMexicali
+MX,Mexicali,MXL_Sur,Non Wealthy,Prioritized,both,True,True,True,MX | Mexicali | MXL_Sur
+MX,Mexicali,MXL_Universidad,Wealthy,Prioritized,both,True,True,True,MX | Mexicali | MXL_Universidad
+MX,Minatitlan,Minatitlán,Non Wealthy,Not Prioritized,both,True,True,True,MX | Minatitlan | Minatitlán
+MX,Monclova,Monclova,Non Wealthy,Prioritized,both,True,True,True,MX | Monclova | Monclova
+MX,Monterrey,Apodaca Centro,Non Wealthy,High Priority,both,True,True,True,MX | Monterrey | Apodaca Centro
+MX,Monterrey,Carretera Nacional,Wealthy,Prioritized,both,True,True,True,MX | Monterrey | Carretera Nacional
+MX,Monterrey,Centro,Wealthy,Prioritized,both,True,True,True,MX | Monterrey | Centro
+MX,Monterrey,Contry,Wealthy,Prioritized,both,True,True,True,MX | Monterrey | Contry
+MX,Monterrey,Cumbres Poniente,Wealthy,High Priority,both,True,True,True,MX | Monterrey | Cumbres Poniente
+MX,Monterrey,Escobedo,Non Wealthy,Prioritized,both,True,True,True,MX | Monterrey | Escobedo
+MX,Monterrey,Independencia,Non Wealthy,Prioritized,both,True,True,True,MX | Monterrey | Independencia
+MX,Monterrey,La Fe,Non Wealthy,Prioritized,both,True,True,True,MX | Monterrey | La Fe
+MX,Monterrey,MTY_Apodaca_Huinalá,Non Wealthy,High Priority,both,True,True,True,MX | Monterrey | MTY_Apodaca_Huinalá
+MX,Monterrey,MTY_Guadalupe,Non Wealthy,High Priority,both,True,True,True,MX | Monterrey | MTY_Guadalupe
+MX,Monterrey,Mitras Centro,Wealthy,Prioritized,both,True,True,True,MX | Monterrey | Mitras Centro
+MX,Monterrey,San Nicolás,Wealthy,High Priority,both,True,True,True,MX | Monterrey | San Nicolás
+MX,Monterrey,San Pedro,Wealthy,Prioritized,both,True,True,True,MX | Monterrey | San Pedro
+MX,Monterrey,Santa Catarina,Wealthy,High Priority,both,True,True,True,MX | Monterrey | Santa Catarina
+MX,Monterrey,Santiago,,,left_only,True,False,False,MX | Monterrey | Santiago
+MX,Morelia,MOR Las Américas,Wealthy,Prioritized,both,True,True,True,MX | Morelia | MOR Las Américas
+MX,Morelia,MOR_Itzicuaro,Non Wealthy,Prioritized,both,True,True,True,MX | Morelia | MOR_Itzicuaro
+MX,Morelia,MOR_Puerto_Buenavista_Aldea,Wealthy,Prioritized,both,True,True,True,MX | Morelia | MOR_Puerto_Buenavista_Aldea
+MX,Morelia,MOR_Villa_Tzipekua,Non Wealthy,Prioritized,both,True,True,True,MX | Morelia | MOR_Villa_Tzipekua
+MX,Moroleon,URO_Centro,Non Wealthy,Not Prioritized,both,True,True,True,MX | Moroleon | URO_Centro
+MX,Moroleon,URO_Moroleón Centro,Non Wealthy,Not Prioritized,both,True,True,True,MX | Moroleon | URO_Moroleón Centro
+MX,Nacajuca,NCA Jalpa,,,left_only,True,False,False,MX | Nacajuca | NCA Jalpa
+MX,Navojoa,Navojoa,Non Wealthy,Not Prioritized,both,True,True,True,MX | Navojoa | Navojoa
+MX,Navolato,NVT Novolato,,,left_only,True,False,False,MX | Navolato | NVT Novolato
+MX,Nogales,Nogales,Non Wealthy,Prioritized,both,True,True,True,MX | Nogales | Nogales
+MX,Nuevo Laredo,Nlar_aeropuerto,Non Wealthy,Prioritized,both,True,True,True,MX | Nuevo Laredo | Nlar_aeropuerto
+MX,Nuevo Laredo,Nlar_centro,Non Wealthy,Prioritized,both,True,True,True,MX | Nuevo Laredo | Nlar_centro
+MX,Oaxaca,OAX Morelos,Non Wealthy,Prioritized,both,True,True,True,MX | Oaxaca | OAX Morelos
+MX,Oaxaca,Oax_Centro,Non Wealthy,Prioritized,both,True,True,True,MX | Oaxaca | Oax_Centro
+MX,Ocotlan,OCN Centro,Non Wealthy,Not Prioritized,both,True,True,True,MX | Ocotlan | OCN Centro
+MX,Orizaba,OZA Ciudad Mendoza,Non Wealthy,Not Prioritized,both,True,True,True,MX | Orizaba | OZA Ciudad Mendoza
+MX,Orizaba,OZA El Bejucal,Non Wealthy,Not Prioritized,both,True,True,True,MX | Orizaba | OZA El Bejucal
+MX,Orizaba,OZA Jalapilla,Non Wealthy,Not Prioritized,both,True,True,True,MX | Orizaba | OZA Jalapilla
+MX,Orizaba,OZA Mirador,Non Wealthy,Not Prioritized,both,True,True,True,MX | Orizaba | OZA Mirador
+MX,Other,Mid_Sur_Aeropuerto,,,left_only,True,False,False,MX | Other | Mid_Sur_Aeropuerto
+MX,Other,Other,,,left_only,True,False,False,MX | Other | Other
+MX,Pachuca,PCH Bosques-Universidad,Wealthy,Prioritized,both,True,True,True,MX | Pachuca | PCH Bosques-Universidad
+MX,Pachuca,PCH Centro-Prepa 3,Non Wealthy,Prioritized,both,True,True,True,MX | Pachuca | PCH Centro-Prepa 3
+MX,Pachuca,PCH Sur,Non Wealthy,Prioritized,both,True,True,True,MX | Pachuca | PCH Sur
+MX,Pachuca,PCH Tlapacoya -Banus,Non Wealthy,Prioritized,both,True,True,True,MX | Pachuca | PCH Tlapacoya -Banus
+MX,Pachuca,PCH Zona Plateada,Wealthy,Prioritized,both,True,True,True,MX | Pachuca | PCH Zona Plateada
+MX,Pachuca,PCH_Calera-Saucillo,Non Wealthy,Prioritized,both,True,True,True,MX | Pachuca | PCH_Calera-Saucillo
+MX,Papantla,PTL Papantla de Olarte,,,left_only,True,False,False,MX | Papantla | PTL Papantla de Olarte
+MX,Penjamo,PMO Centro,,,left_only,True,False,False,MX | Penjamo | PMO Centro
+MX,Piedras Negras,PDN Seccion 1,Non Wealthy,Prioritized,both,True,True,True,MX | Piedras Negras | PDN Seccion 1
+MX,Piedras Negras,PDN_Piedras_Negras,Non Wealthy,Prioritized,both,True,True,True,MX | Piedras Negras | PDN_Piedras_Negras
+MX,Playa Del Carmen,PDC_1,Non Wealthy,Prioritized,both,True,True,True,MX | Playa Del Carmen | PDC_1
+MX,Playa Del Carmen,PDC_Centro,Wealthy,Prioritized,both,True,True,True,MX | Playa Del Carmen | PDC_Centro
+MX,Playa Del Carmen,PDC_Villas_del_Sol,Non Wealthy,Prioritized,both,True,True,True,MX | Playa Del Carmen | PDC_Villas_del_Sol
+MX,Poza Rica De Hidalgo,Poza Rica Hidalgo,Non Wealthy,Not Prioritized,both,True,True,True,MX | Poza Rica De Hidalgo | Poza Rica Hidalgo
+MX,Puebla,Angelopolis,Wealthy,High Priority,both,True,True,True,MX | Puebla | Angelopolis
+MX,Puebla,Centro_calvario,Non Wealthy,Prioritized,both,True,True,True,MX | Puebla | Centro_calvario
+MX,Puebla,Cholula,Non Wealthy,Prioritized,both,True,True,True,MX | Puebla | Cholula
+MX,Puebla,San francisco,Non Wealthy,High Priority,both,True,True,True,MX | Puebla | San francisco
+MX,Puebla,San_sebastian,Non Wealthy,Prioritized,both,True,True,True,MX | Puebla | San_sebastian
+MX,Puerto Vallarta,Pvr_NuevoVallarta,Wealthy,Prioritized,both,True,True,True,MX | Puerto Vallarta | Pvr_NuevoVallarta
+MX,Puerto Vallarta,Pvr_puertovallarta,Non Wealthy,High Priority,both,True,True,True,MX | Puerto Vallarta | Pvr_puertovallarta
+MX,Queretaro,QRO_CENTRO,Wealthy,High Priority,both,True,True,True,MX | Queretaro | QRO_CENTRO
+MX,Queretaro,QRO_CENTRO_SUR,Non Wealthy,Prioritized,both,True,True,True,MX | Queretaro | QRO_CENTRO_SUR
+MX,Queretaro,QRO_DELEG_FELIZ_OZORES,Non Wealthy,Prioritized,both,True,True,True,MX | Queretaro | QRO_DELEG_FELIZ_OZORES
+MX,Queretaro,QRO_EL_PUEBLITO,Wealthy,Prioritized,both,True,True,True,MX | Queretaro | QRO_EL_PUEBLITO
+MX,Queretaro,QRO_JURICA_JURIQUILLA,Non Wealthy,Prioritized,both,True,True,True,MX | Queretaro | QRO_JURICA_JURIQUILLA
+MX,Queretaro,QRO_REFUGIO_ZIBATA,Non Wealthy,Prioritized,both,True,True,True,MX | Queretaro | QRO_REFUGIO_ZIBATA
+MX,Reynosa,Rey_benito_juarez,Non Wealthy,Prioritized,both,True,True,True,MX | Reynosa | Rey_benito_juarez
+MX,Reynosa,Rey_florida,Non Wealthy,Prioritized,both,True,True,True,MX | Reynosa | Rey_florida
+MX,Reynosa,Reynosa_centro,Wealthy,Prioritized,both,True,True,True,MX | Reynosa | Reynosa_centro
+MX,Rio Bravo,RIB Rio Bravo NTE,,,left_only,True,False,False,MX | Rio Bravo | RIB Rio Bravo NTE
+MX,Rio Bravo,RIB Rio Bravo SUR,,,left_only,True,False,False,MX | Rio Bravo | RIB Rio Bravo SUR
+MX,Rio Verde,RVE Rio Verde Centro,Non Wealthy,Not Prioritized,both,True,True,True,MX | Rio Verde | RVE Rio Verde Centro
+MX,Rio Verde,RVE Rio Verde El Manantial,Non Wealthy,Not Prioritized,both,True,True,True,MX | Rio Verde | RVE Rio Verde El Manantial
+MX,Rio Verde,RVE Rio Verde El Refugio,,,left_only,True,False,False,MX | Rio Verde | RVE Rio Verde El Refugio
+MX,Rosarito,Rosarito,Non Wealthy,Not Prioritized,both,True,True,True,MX | Rosarito | Rosarito
+MX,Salamanca,Salamanca,Non Wealthy,Not Prioritized,both,True,True,True,MX | Salamanca | Salamanca
+MX,Saltillo,SAL_Centro,Wealthy,High Priority,both,True,True,True,MX | Saltillo | SAL_Centro
+MX,Saltillo,SAL_El Mimbre,Non Wealthy,Prioritized,both,True,True,True,MX | Saltillo | SAL_El Mimbre
+MX,Saltillo,SAL_Mirasierra,Wealthy,Prioritized,both,True,True,True,MX | Saltillo | SAL_Mirasierra
+MX,Saltillo,SAL_Norte,Wealthy,Prioritized,both,True,True,True,MX | Saltillo | SAL_Norte
+MX,Saltillo,SAL_Saltillo 2000,Non Wealthy,Prioritized,both,True,True,True,MX | Saltillo | SAL_Saltillo 2000
+MX,Saltillo,Sal_Ramos Arizpe,Non Wealthy,Prioritized,both,True,True,True,MX | Saltillo | Sal_Ramos Arizpe
+MX,San Cristobal De Las Casas,San Cristobal de las casas,Non Wealthy,Not Prioritized,both,True,True,True,MX | San Cristobal De Las Casas | San Cristobal de las casas
+MX,San Jose Del Cabo,San Jose del Cabo,Non Wealthy,Prioritized,both,True,True,True,MX | San Jose Del Cabo | San Jose del Cabo
+MX,San Juan Del Rio,SAN JUAN DEL RIO,Non Wealthy,Prioritized,both,True,True,True,MX | San Juan Del Rio | SAN JUAN DEL RIO
+MX,San Luis Potosi,SLP_Centro,Non Wealthy,Prioritized,both,True,True,True,MX | San Luis Potosi | SLP_Centro
+MX,San Luis Potosi,SLP_Morales_Saucito,Non Wealthy,Prioritized,both,True,True,True,MX | San Luis Potosi | SLP_Morales_Saucito
+MX,San Luis Potosi,SLP_Pozos,Non Wealthy,Prioritized,both,True,True,True,MX | San Luis Potosi | SLP_Pozos
+MX,San Luis Potosi,SLP_Sendero,Non Wealthy,Prioritized,both,True,True,True,MX | San Luis Potosi | SLP_Sendero
+MX,San Luis Potosi,SLP_Soledad,Non Wealthy,Prioritized,both,True,True,True,MX | San Luis Potosi | SLP_Soledad
+MX,San Luis Potosi,SLP_penasco,Non Wealthy,Prioritized,both,True,True,True,MX | San Luis Potosi | SLP_penasco
+MX,San Luis Rio Colorado,San Luis Río Colorado,Non Wealthy,Prioritized,both,True,True,True,MX | San Luis Rio Colorado | San Luis Río Colorado
+MX,San Miguel De Allende,SMA Centro,Wealthy,Prioritized,both,True,True,True,MX | San Miguel De Allende | SMA Centro
+MX,Santo Domingo Tehuantepec,THC Centro,Non Wealthy,Not Prioritized,both,True,True,True,MX | Santo Domingo Tehuantepec | THC Centro
+MX,Silao,SIL Centro,Non Wealthy,Not Prioritized,both,True,True,True,MX | Silao | SIL Centro
+MX,Tampico,Tam_Altamira,Non Wealthy,Prioritized,both,True,True,True,MX | Tampico | Tam_Altamira
+MX,Tampico,Tam_Centro,Wealthy,Prioritized,both,True,True,True,MX | Tampico | Tam_Centro
+MX,Tampico,Tam_Madero,Non Wealthy,Prioritized,both,True,True,True,MX | Tampico | Tam_Madero
+MX,Tampico,Tam_aeropuerto,Non Wealthy,Prioritized,both,True,True,True,MX | Tampico | Tam_aeropuerto
+MX,Tapachula,Tapachula,Non Wealthy,Not Prioritized,both,True,True,True,MX | Tapachula | Tapachula
+MX,Tecate,TCE Los Maestros,Non Wealthy,Not Prioritized,both,True,True,True,MX | Tecate | TCE Los Maestros
+MX,Tecate,TCE Santa Anita,Non Wealthy,Not Prioritized,both,True,True,True,MX | Tecate | TCE Santa Anita
+MX,Tecate,TCE Tecate,Non Wealthy,Not Prioritized,both,True,True,True,MX | Tecate | TCE Tecate
+MX,Tecoman,TCM Centro,Non Wealthy,Not Prioritized,both,True,True,True,MX | Tecoman | TCM Centro
+MX,Tehuacan,Tehuacán,Non Wealthy,Not Prioritized,both,True,True,True,MX | Tehuacan | Tehuacán
+MX,Tepic,TEP_CENTRO_MOLOLOA,Non Wealthy,Prioritized,both,True,True,True,MX | Tepic | TEP_CENTRO_MOLOLOA
+MX,Tepic,TEP_SUR_XALISCO,Non Wealthy,Prioritized,both,True,True,True,MX | Tepic | TEP_SUR_XALISCO
+MX,Texcoco,Texcoco,Non Wealthy,Not Prioritized,both,True,True,True,MX | Texcoco | Texcoco
+MX,Teziutlan,TEZ_Centro,Non Wealthy,Not Prioritized,both,True,True,True,MX | Teziutlan | TEZ_Centro
+MX,Teziutlan,TEZ_San Diego,Non Wealthy,Not Prioritized,both,True,True,True,MX | Teziutlan | TEZ_San Diego
+MX,Tijuana,TIJ_Buenos_Aires,Non Wealthy,Prioritized,both,True,True,True,MX | Tijuana | TIJ_Buenos_Aires
+MX,Tijuana,TIJ_Casa_Blanca,Non Wealthy,Prioritized,both,True,True,True,MX | Tijuana | TIJ_Casa_Blanca
+MX,Tijuana,TIJ_Centro_Norte,Wealthy,High Priority,both,True,True,True,MX | Tijuana | TIJ_Centro_Norte
+MX,Tijuana,TIJ_El_Refugio,Non Wealthy,Prioritized,both,True,True,True,MX | Tijuana | TIJ_El_Refugio
+MX,Tijuana,TIJ_Florido_Mariano,Non Wealthy,Prioritized,both,True,True,True,MX | Tijuana | TIJ_Florido_Mariano
+MX,Tijuana,TIJ_Hipodromo,Wealthy,High Priority,both,True,True,True,MX | Tijuana | TIJ_Hipodromo
+MX,Tijuana,TIJ_Insurgentes,Wealthy,Prioritized,both,True,True,True,MX | Tijuana | TIJ_Insurgentes
+MX,Tijuana,TIJ_Otay_Industrial,Wealthy,Prioritized,both,True,True,True,MX | Tijuana | TIJ_Otay_Industrial
+MX,Tijuana,TIJ_Santa_Fe,Wealthy,Prioritized,both,True,True,True,MX | Tijuana | TIJ_Santa_Fe
+MX,Tlaxcala,TLX Altiplano,Non Wealthy,Not Prioritized,both,True,True,True,MX | Tlaxcala | TLX Altiplano
+MX,Tlaxcala,TLX CHIAUTEMPAN,Non Wealthy,Not Prioritized,both,True,True,True,MX | Tlaxcala | TLX CHIAUTEMPAN
+MX,Tlaxcala,TLX San Diego Metepec,Non Wealthy,Not Prioritized,both,True,True,True,MX | Tlaxcala | TLX San Diego Metepec
+MX,Tlaxcala,TLX San Esteban,Non Wealthy,Not Prioritized,both,True,True,True,MX | Tlaxcala | TLX San Esteban
+MX,Tlaxcala,TLX San Gabriel Cuauhtla,Non Wealthy,Not Prioritized,both,True,True,True,MX | Tlaxcala | TLX San Gabriel Cuauhtla
+MX,Tlaxcala,TLX San Pedro Muñoztla,Non Wealthy,Not Prioritized,both,True,True,True,MX | Tlaxcala | TLX San Pedro Muñoztla
+MX,Tlaxcala,TLX Santa Cruz Tetela,Non Wealthy,Not Prioritized,both,True,True,True,MX | Tlaxcala | TLX Santa Cruz Tetela
+MX,Tlaxcala,TLX Tlaxcala Centro,Non Wealthy,Not Prioritized,both,True,True,True,MX | Tlaxcala | TLX Tlaxcala Centro
+MX,Tlaxcala,TXL Apizaco,Non Wealthy,Not Prioritized,both,True,True,True,MX | Tlaxcala | TXL Apizaco
+MX,Tlaxcala,TXL San José,Non Wealthy,Not Prioritized,both,True,True,True,MX | Tlaxcala | TXL San José
+MX,Toluca,Tol_Centro,Non Wealthy,Prioritized,both,True,True,True,MX | Toluca | Tol_Centro
+MX,Toluca,Tol_Metepec,Wealthy,Prioritized,both,True,True,True,MX | Toluca | Tol_Metepec
+MX,Toluca,Tol_Teconlógico-Bicentenario,Non Wealthy,Prioritized,both,True,True,True,MX | Toluca | Tol_Teconlógico-Bicentenario
+MX,Toluca,Tol_Toltepec-lerma,Non Wealthy,Prioritized,both,True,True,True,MX | Toluca | Tol_Toltepec-lerma
+MX,Toluca,Tol_Zinacantepec_Centro,Non Wealthy,Prioritized,both,True,True,True,MX | Toluca | Tol_Zinacantepec_Centro
+MX,Torreon,Tor_centro,Non Wealthy,Prioritized,both,True,True,True,MX | Torreon | Tor_centro
+MX,Torreon,Tor_gomez_palacio,Non Wealthy,Prioritized,both,True,True,True,MX | Torreon | Tor_gomez_palacio
+MX,Torreon,Tor_norte,Wealthy,Prioritized,both,True,True,True,MX | Torreon | Tor_norte
+MX,Torreon,Tor_sur,Wealthy,Prioritized,both,True,True,True,MX | Torreon | Tor_sur
+MX,Tula De Allende,TDA Centro,Non Wealthy,Not Prioritized,both,True,True,True,MX | Tula De Allende | TDA Centro
+MX,Tula De Allende,TDA El Llano,Non Wealthy,Not Prioritized,both,True,True,True,MX | Tula De Allende | TDA El Llano
+MX,Tula De Allende,TDA San Marcos,Non Wealthy,Not Prioritized,both,True,True,True,MX | Tula De Allende | TDA San Marcos
+MX,Tula De Allende,TDA Santa María Ilucan,Non Wealthy,Not Prioritized,both,True,True,True,MX | Tula De Allende | TDA Santa María Ilucan
+MX,Tulancingo,TGO Centro,Non Wealthy,Not Prioritized,both,True,True,True,MX | Tulancingo | TGO Centro
+MX,Tulancingo,TGO Cuautepec,Non Wealthy,Not Prioritized,both,True,True,True,MX | Tulancingo | TGO Cuautepec
+MX,Tulancingo,TGO Jaltepec,Non Wealthy,Not Prioritized,both,True,True,True,MX | Tulancingo | TGO Jaltepec
+MX,Tulancingo,TGO La Rayuela,Non Wealthy,Not Prioritized,both,True,True,True,MX | Tulancingo | TGO La Rayuela
+MX,Tulum,TUL_Tulum,Wealthy,Prioritized,both,True,True,True,MX | Tulum | TUL_Tulum
+MX,Tuxpam,TUX_Centro,Non Wealthy,Not Prioritized,both,True,True,True,MX | Tuxpam | TUX_Centro
+MX,Tuxpam,TUX_Santiago_de_La_Peña,Non Wealthy,Not Prioritized,both,True,True,True,MX | Tuxpam | TUX_Santiago_de_La_Peña
+MX,Tuxpam,TUX_Tampamacchoco,Non Wealthy,Not Prioritized,both,True,True,True,MX | Tuxpam | TUX_Tampamacchoco
+MX,Tuxtla Gutierrez,TUX Albania,Non Wealthy,Prioritized,both,True,True,True,MX | Tuxtla Gutierrez | TUX Albania
+MX,Tuxtla Gutierrez,TUX Jardines,Wealthy,Prioritized,both,True,True,True,MX | Tuxtla Gutierrez | TUX Jardines
+MX,Tuxtla Gutierrez,TUX Teran,Non Wealthy,Prioritized,both,True,True,True,MX | Tuxtla Gutierrez | TUX Teran
+MX,Tuxtla Gutierrez,TUX_San Francisco Real,Wealthy,Prioritized,both,True,True,True,MX | Tuxtla Gutierrez | TUX_San Francisco Real
+MX,Uruapan,Uruapan,Non Wealthy,Prioritized,both,True,True,True,MX | Uruapan | Uruapan
+MX,Valle De Bravo,VDB_Valle_De_Bravo,Wealthy,Prioritized,both,True,True,True,MX | Valle De Bravo | VDB_Valle_De_Bravo
+MX,Valle De Chalco,Valle_de_Chalco,Non Wealthy,Not Prioritized,both,True,True,True,MX | Valle De Chalco | Valle_de_Chalco
+MX,Valle De Santiago,VDS Valle de Santiago,,,left_only,True,False,False,MX | Valle De Santiago | VDS Valle de Santiago
+MX,Veracruz,VER_Boca,Wealthy,Prioritized,both,True,True,True,MX | Veracruz | VER_Boca
+MX,Veracruz,VER_Centro,Non Wealthy,Prioritized,both,True,True,True,MX | Veracruz | VER_Centro
+MX,Veracruz,VER_Costa-Oro,Wealthy,Prioritized,both,True,True,True,MX | Veracruz | VER_Costa-Oro
+MX,Veracruz,VER_Río Medio-Amapolas,Non Wealthy,Prioritized,both,True,True,True,MX | Veracruz | VER_Río Medio-Amapolas
+MX,Villahermosa,VSA_Centro,Wealthy,Prioritized,both,True,True,True,MX | Villahermosa | VSA_Centro
+MX,Villahermosa,VSA_Florida,Non Wealthy,Prioritized,both,True,True,True,MX | Villahermosa | VSA_Florida
+MX,Villahermosa,VSA_Sendero,Non Wealthy,Prioritized,both,True,True,True,MX | Villahermosa | VSA_Sendero
+MX,Xalapa,Xalapa Bugambilias,Wealthy,Prioritized,both,True,True,True,MX | Xalapa | Xalapa Bugambilias
+MX,Xalapa,Xalapa Centro,Non Wealthy,Prioritized,both,True,True,True,MX | Xalapa | Xalapa Centro
+MX,Xalapa,Xalapa Revolucion,Non Wealthy,Prioritized,both,True,True,True,MX | Xalapa | Xalapa Revolucion
+MX,Zacatecas,ZAC Campesina,Non Wealthy,Not Prioritized,both,True,True,True,MX | Zacatecas | ZAC Campesina
+MX,Zacatecas,ZAC Centro,Non Wealthy,Not Prioritized,both,True,True,True,MX | Zacatecas | ZAC Centro
+MX,Zacatecas,ZAC Mecanicos,Non Wealthy,Not Prioritized,both,True,True,True,MX | Zacatecas | ZAC Mecanicos
+MX,Zacatecas,ZAC Progresista,Non Wealthy,Not Prioritized,both,True,True,True,MX | Zacatecas | ZAC Progresista
+MX,Zacatecas,ZAC Telefe,Non Wealthy,Not Prioritized,both,True,True,True,MX | Zacatecas | ZAC Telefe
+MX,Zacatecas,ZAC Tres Cruces,Non Wealthy,Not Prioritized,both,True,True,True,MX | Zacatecas | ZAC Tres Cruces
+MX,Zamora,ZAM_Zamora_1,Non Wealthy,Prioritized,both,True,True,True,MX | Zamora | ZAM_Zamora_1
+MX,Zamora,ZMA Jacona,Non Wealthy,Prioritized,both,True,True,True,MX | Zamora | ZMA Jacona
+PE,Abancay,Las Americas,,,left_only,True,False,False,PE | Abancay | Las Americas
+PE,Arequipa,Arequipa Sur,Non Wealthy,Prioritized,both,True,True,True,PE | Arequipa | Arequipa Sur
+PE,Arequipa,Bustamante y Rivero,Non Wealthy,Prioritized,both,True,True,True,PE | Arequipa | Bustamante y Rivero
+PE,Arequipa,Centro Historico Arequipa,Non Wealthy,Prioritized,both,True,True,True,PE | Arequipa | Centro Historico Arequipa
+PE,Arequipa,Cercado Arequipa,Non Wealthy,High Priority,both,True,True,True,PE | Arequipa | Cercado Arequipa
+PE,Arequipa,Cerro Verde Suroeste,Non Wealthy,Prioritized,both,True,True,True,PE | Arequipa | Cerro Verde Suroeste
+PE,Arequipa,Misti Norte,Non Wealthy,Prioritized,both,True,True,True,PE | Arequipa | Misti Norte
+PE,Arequipa,Paucarpata,Non Wealthy,Prioritized,both,True,True,True,PE | Arequipa | Paucarpata
+PE,Arequipa,PichuPichu Este,Non Wealthy,Prioritized,both,True,True,True,PE | Arequipa | PichuPichu Este
+PE,Cajamarca,Baños del Inca,Non Wealthy,Not Prioritized,both,True,True,True,PE | Cajamarca | Baños del Inca
+PE,Cajamarca,Cesar Tello,Non Wealthy,Not Prioritized,both,True,True,True,PE | Cajamarca | Cesar Tello
+PE,Cajamarca,San Jose,Non Wealthy,Not Prioritized,both,True,True,True,PE | Cajamarca | San Jose
+PE,Chiclayo,Centro Chiclayo,Non Wealthy,Prioritized,both,True,True,True,PE | Chiclayo | Centro Chiclayo
+PE,Chiclayo,Obrero Municipal,Non Wealthy,Prioritized,both,True,True,True,PE | Chiclayo | Obrero Municipal
+PE,Chimbote,Bellamar,Non Wealthy,Not Prioritized,both,True,True,True,PE | Chimbote | Bellamar
+PE,Chimbote,Bolivar,Non Wealthy,Not Prioritized,both,True,True,True,PE | Chimbote | Bolivar
+PE,Chimbote,Caceres aramayo,Non Wealthy,Not Prioritized,both,True,True,True,PE | Chimbote | Caceres aramayo
+PE,Chimbote,Florida,Non Wealthy,Not Prioritized,both,True,True,True,PE | Chimbote | Florida
+PE,Chimbote,Nuevo Chimbote,Non Wealthy,Not Prioritized,both,True,True,True,PE | Chimbote | Nuevo Chimbote
+PE,Chincha,GROCIO PRADO,,,left_only,True,False,False,PE | Chincha | GROCIO PRADO
+PE,Cusco,Centro Cusco,Non Wealthy,Prioritized,both,True,True,True,PE | Cusco | Centro Cusco
+PE,Cusco,Larapa,Non Wealthy,Prioritized,both,True,True,True,PE | Cusco | Larapa
+PE,Cusco,Magisterio,Non Wealthy,Prioritized,both,True,True,True,PE | Cusco | Magisterio
+PE,Huacho,Huacho,,,left_only,True,False,False,PE | Huacho | Huacho
+PE,Huancayo,Acocancha,Non Wealthy,Prioritized,both,True,True,True,PE | Huancayo | Acocancha
+PE,Huancayo,Chilca,Non Wealthy,Prioritized,both,True,True,True,PE | Huancayo | Chilca
+PE,Huancayo,Huancayo centro,Non Wealthy,Prioritized,both,True,True,True,PE | Huancayo | Huancayo centro
+PE,Huancayo,Lamblaspata,Non Wealthy,Prioritized,both,True,True,True,PE | Huancayo | Lamblaspata
+PE,Huanuco,Amarilis,,,left_only,True,False,False,PE | Huanuco | Amarilis
+PE,Ica,Centro Ica,Non Wealthy,Prioritized,both,True,True,True,PE | Ica | Centro Ica
+PE,Ica,La Angostura,Non Wealthy,Prioritized,both,True,True,True,PE | Ica | La Angostura
+PE,Ica,Parcona,Non Wealthy,Prioritized,both,True,True,True,PE | Ica | Parcona
+PE,Ica,Puente_Blanco,Non Wealthy,Prioritized,both,True,True,True,PE | Ica | Puente_Blanco
+PE,Ica,San_Joaquin,Non Wealthy,Prioritized,both,True,True,True,PE | Ica | San_Joaquin
+PE,Ica,Santo_Domingo,Non Wealthy,Prioritized,both,True,True,True,PE | Ica | Santo_Domingo
+PE,Lima,Alameda Norte,Non Wealthy,Not Prioritized,both,True,True,True,PE | Lima | Alameda Norte
+PE,Lima,Ate Centro,Non Wealthy,Prioritized,both,True,True,True,PE | Lima | Ate Centro
+PE,Lima,Ate Norte,Non Wealthy,Not Prioritized,both,True,True,True,PE | Lima | Ate Norte
+PE,Lima,Callao,Non Wealthy,Prioritized,both,True,True,True,PE | Lima | Callao
+PE,Lima,Campo Fe Norte,Non Wealthy,Prioritized,both,True,True,True,PE | Lima | Campo Fe Norte
+PE,Lima,Campoy,Non Wealthy,High Priority,both,True,True,True,PE | Lima | Campoy
+PE,Lima,Centro Lima,Wealthy,Prioritized,both,True,True,True,PE | Lima | Centro Lima
+PE,Lima,Centro Lima Red,Non Wealthy,Not Prioritized,both,True,True,True,PE | Lima | Centro Lima Red
+PE,Lima,Chorrillos,Non Wealthy,High Priority,both,True,True,True,PE | Lima | Chorrillos
+PE,Lima,Comas,Non Wealthy,High Priority,both,True,True,True,PE | Lima | Comas
+PE,Lima,Cono norte,Non Wealthy,High Priority,both,True,True,True,PE | Lima | Cono norte
+PE,Lima,El Carmen,Non Wealthy,Prioritized,both,True,True,True,PE | Lima | El Carmen
+PE,Lima,Huachipa,Non Wealthy,Prioritized,both,True,True,True,PE | Lima | Huachipa
+PE,Lima,Huaycan,Non Wealthy,Not Prioritized,both,True,True,True,PE | Lima | Huaycan
+PE,Lima,Huayna Capac,Non Wealthy,Prioritized,both,True,True,True,PE | Lima | Huayna Capac
+PE,Lima,La Florida,Non Wealthy,Prioritized,both,True,True,True,PE | Lima | La Florida
+PE,Lima,La Molina,Wealthy,High Priority,both,True,True,True,PE | Lima | La Molina
+PE,Lima,La Taboada,Non Wealthy,Not Prioritized,both,True,True,True,PE | Lima | La Taboada
+PE,Lima,Los Halcones,Non Wealthy,Not Prioritized,both,True,True,True,PE | Lima | Los Halcones
+PE,Lima,Lucyana,Non Wealthy,Prioritized,both,True,True,True,PE | Lima | Lucyana
+PE,Lima,Miraflores,Wealthy,Prioritized,both,True,True,True,PE | Lima | Miraflores
+PE,Lima,Monterrico,Wealthy,Prioritized,both,True,True,True,PE | Lima | Monterrico
+PE,Lima,Pachacutec,Non Wealthy,Not Prioritized,both,True,True,True,PE | Lima | Pachacutec
+PE,Lima,Plaza de Acho Red,Non Wealthy,Not Prioritized,both,True,True,True,PE | Lima | Plaza de Acho Red
+PE,Lima,Pumacahua,Non Wealthy,Prioritized,both,True,True,True,PE | Lima | Pumacahua
+PE,Lima,Rosa Luz,Non Wealthy,Not Prioritized,both,True,True,True,PE | Lima | Rosa Luz
+PE,Lima,San Borja,Wealthy,Prioritized,both,True,True,True,PE | Lima | San Borja
+PE,Lima,San Gabriel Alto,Non Wealthy,Not Prioritized,both,True,True,True,PE | Lima | San Gabriel Alto
+PE,Lima,San Juan de Lurigancho,Non Wealthy,High Priority,both,True,True,True,PE | Lima | San Juan de Lurigancho
+PE,Lima,San Juan de Lurigancho Centro,Non Wealthy,Prioritized,both,True,True,True,PE | Lima | San Juan de Lurigancho Centro
+PE,Lima,San Juan de Miraflores,Non Wealthy,High Priority,both,True,True,True,PE | Lima | San Juan de Miraflores
+PE,Lima,San Luis Red,Non Wealthy,Not Prioritized,both,True,True,True,PE | Lima | San Luis Red
+PE,Lima,San Miguel,Wealthy,Prioritized,both,True,True,True,PE | Lima | San Miguel
+PE,Lima,San isidro,Wealthy,Prioritized,both,True,True,True,PE | Lima | San isidro
+PE,Lima,Santa Anita,Non Wealthy,High Priority,both,True,True,True,PE | Lima | Santa Anita
+PE,Lima,Ventanilla Alta,Non Wealthy,Not Prioritized,both,True,True,True,PE | Lima | Ventanilla Alta
+PE,Lima,Villa Club,Non Wealthy,Not Prioritized,both,True,True,True,PE | Lima | Villa Club
+PE,Lima,Zona La Victoria Red,Non Wealthy,Not Prioritized,both,True,True,True,PE | Lima | Zona La Victoria Red
+PE,Mancora,Mancora_Pocitas,Non Wealthy,Not Prioritized,both,True,True,True,PE | Mancora | Mancora_Pocitas
+PE,Mancora,Vichayito,Non Wealthy,Not Prioritized,both,True,True,True,PE | Mancora | Vichayito
+PE,Other,Asia,,,left_only,True,False,False,PE | Other | Asia
+PE,Other,Other,,,left_only,True,False,False,PE | Other | Other
+PE,Piura,Castilla,Non Wealthy,Not Prioritized,both,True,True,True,PE | Piura | Castilla
+PE,Piura,Enace,Non Wealthy,Prioritized,both,True,True,True,PE | Piura | Enace
+PE,Piura,La Molina,Non Wealthy,Not Prioritized,both,True,True,True,PE | Piura | La Molina
+PE,Piura,Miraflores Centro,Non Wealthy,Prioritized,both,True,True,True,PE | Piura | Miraflores Centro
+PE,Piura,Residencial,Non Wealthy,Prioritized,both,True,True,True,PE | Piura | Residencial
+PE,Piura,Villa California,Non Wealthy,Prioritized,both,True,True,True,PE | Piura | Villa California
+PE,Pucallpa,Calleria,,,left_only,True,False,False,PE | Pucallpa | Calleria
+PE,Punta Hermosa,Sur Chico Playas,Non Wealthy,Prioritized,both,True,True,True,PE | Punta Hermosa | Sur Chico Playas
+PE,Talara,TALARA,,,left_only,True,False,False,PE | Talara | TALARA
+PE,Tarapoto,Barrio Comercio,,,left_only,True,False,False,PE | Tarapoto | Barrio Comercio
+PE,Trujillo,Centro Trujillo,Non Wealthy,High Priority,both,True,True,True,PE | Trujillo | Centro Trujillo
+PE,Trujillo,El Porvenir,Non Wealthy,Not Prioritized,both,True,True,True,PE | Trujillo | El Porvenir
+PE,Trujillo,Huanchaco,Non Wealthy,Not Prioritized,both,True,True,True,PE | Trujillo | Huanchaco
+PE,Trujillo,La Esperanza,Non Wealthy,Prioritized,both,True,True,True,PE | Trujillo | La Esperanza
+PE,Trujillo,Vista Alegre,Non Wealthy,Prioritized,both,True,True,True,PE | Trujillo | Vista Alegre
+UY,Montevideo,Barra MVD3,Non Wealthy,Not Prioritized,both,True,True,True,UY | Montevideo | Barra MVD3
+UY,Montevideo,Carrasco,Non Wealthy,Prioritized,both,True,True,True,UY | Montevideo | Carrasco
+UY,Montevideo,Centro,Non Wealthy,Prioritized,both,True,True,True,UY | Montevideo | Centro
+UY,Montevideo,LAGOMAR,,,left_only,True,False,False,UY | Montevideo | LAGOMAR
+UY,Montevideo,Malvin,Non Wealthy,High Priority,both,True,True,True,UY | Montevideo | Malvin
+UY,Montevideo,Nuevocentro,Non Wealthy,Prioritized,both,True,True,True,UY | Montevideo | Nuevocentro
+UY,Montevideo,Pocitos,Non Wealthy,High Priority,both,True,True,True,UY | Montevideo | Pocitos
+UY,Montevideo,Prado,Non Wealthy,Prioritized,both,True,True,True,UY | Montevideo | Prado
+UY,Other,Other,,,left_only,True,False,False,UY | Other | Other
