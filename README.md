@@ -1,5 +1,7 @@
 # Operations Analysis
 
+> **Overview (EN).** A local solution for operations analysis that combines a conversational interface with a deterministic analytics layer. Gemini interprets the question, keeps the conversational context and writes the final answer, while numbers, filters, trends, rankings, benchmarks and reports come from deterministic tools built on a curated dataset. It has two surfaces: a chat that answers open questions with tables, charts and evidence, and an executive report generator. Under the Streamlit app there are four layers: a data pipeline, a semantic layer of metric definitions, an analytical toolbox and the agent. The dataset is emulated data.
+
 Este repositorio contiene una solución local diseñada para operations analysis. El proyecto combina una interfaz conversacional con una capa analítica determinística para responder preguntas de negocio y generar insights ejecutivos sobre el dataset entregado.
 
 La clave del chat no está solo en la interfaz, sino en la fundamentación del tooling. Gemini interpreta la pregunta, entiende el contexto conversacional y sintetiza la respuesta final. Los números, filtros, tendencias, rankings, benchmarks y reportes salen de herramientas determinísticas construidas sobre un dataset curado. Esa separación reduce alucinaciones, mejora la precisión y hace mucho más manejable validar, explicar y extender el sistema.
